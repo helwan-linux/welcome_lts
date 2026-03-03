@@ -18,6 +18,7 @@ import shutil
 
 from services_tab import create_services_tab
 from feedback_tab import create_feedback_tab
+from helwan_tools import helwan_tools
 
 # === إعداد الترجمة ===
 def load_translation(language_code):
@@ -345,7 +346,11 @@ class WelcomeApp(QWidget):
 		main_layout.addWidget(self.tabs)
 		self.setLayout(main_layout)
 		
+		self.tabs.addTab(helwan_tools(self, _), _("Trace"))
+		
+		
 		self.tabs.addTab(create_feedback_tab(self, _), _("Feedback"))
+		
 
 		# إعدادات نافذة
 		self.setWindowTitle(_("Welcome to Helwan Linux"))
@@ -355,6 +360,7 @@ class WelcomeApp(QWidget):
 		self.load_settings()
 
 	# دالة لإنشاء تبويب منظف المزامنة (لسه هنضيف جواه عناصر واجهة المستخدم)
+	
 	def create_sync_cleaner_tab(self):
 		sync_cleaner_tab = QWidget()
 		sync_layout = QVBoxLayout(sync_cleaner_tab)
