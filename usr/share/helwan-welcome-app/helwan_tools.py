@@ -87,15 +87,15 @@ def helwan_tools(parent, _):
     layout.addWidget(trace_group)
     
     
-     # --- 5. hel-store ---
-    trace_group = QGroupBox(_("Apps handler (helwan store)"))
-    t_layout = QVBoxLayout()
-    t_layout.addWidget(QLabel(_("install and remove apps in ease.")))
-    t_btn = QPushButton(_("hel-store"))
-    t_btn.clicked.connect(lambda: parent.run_terminal_cmd("hel-store"))
-    t_layout.addWidget(t_btn)
-    trace_group.setLayout(t_layout)
-    layout.addWidget(trace_group)
+     # # --- 5. hel-store ---
+    # trace_group = QGroupBox(_("Apps handler (helwan store)"))
+    # t_layout = QVBoxLayout()
+    # t_layout.addWidget(QLabel(_("install and remove apps in ease.")))
+    # t_btn = QPushButton(_("hel-store"))
+    # t_btn.clicked.connect(lambda: parent.run_terminal_cmd("hel-store"))
+    # t_layout.addWidget(t_btn)
+    # trace_group.setLayout(t_layout)
+    # layout.addWidget(trace_group)
     
     layout.addStretch(1)
     

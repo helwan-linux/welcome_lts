@@ -467,7 +467,7 @@ class WelcomeApp(QWidget):
 		# Documentation and Support
 		docs_layout = QHBoxLayout()
 		self.docs_btn = self.create_button(_("Open Documentation"),
-										   lambda: self.open_url("https://helwan-linux.mystrikingly.com/documentation"))
+										   lambda: self.open_url("https://archive.org/compress/helwan-linux-docs.tar"))
 		docs_layout.addWidget(self.docs_btn)
 		self.youtube_btn = self.create_button(_("Open YouTube Channel"),
 											  lambda: self.open_url("https://www.youtube.com/@HelwanO.S"))
