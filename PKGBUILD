@@ -1,8 +1,8 @@
 # Maintainer: Saeed Badrelden <saeedbadrelden2021@gmail.com>
 pkgname=welcome_lts
 _pkgname=welcome_lts
-pkgver=1
-pkgrel=02
+pkgver=1.0
+pkgrel=04
 pkgdesc="Welcome application for helwanlinux"
 arch=('any')
 url="https://github.com/helwan-linux/welcome_lts"
