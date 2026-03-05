@@ -60,21 +60,33 @@ def helwan_tools(parent, _):
     pm_layout = QVBoxLayout()
     pm_layout.addWidget(QLabel(_("Manage CPU affinity, I/O, and network.")))
     pm_btn = QPushButton(_("Launch Manager"))
-    pm_btn.clicked.connect(lambda: parent.run_terminal_cmd("helwan-process-manager"))
+    pm_btn.clicked.connect(lambda: parent.run_terminal_cmd("hel-process"))
     pm_layout.addWidget(pm_btn)
     pm_group.setLayout(pm_layout)
     layout.addWidget(pm_group)
 
-    # --- 3. Hel-trace ---
-    trace_group = QGroupBox(_("Performance Tracer (Hel-trace)"))
+    # --- 3. Hel-bootfix ---
+    trace_group = QGroupBox(_("Performance Tracer (Boot Fixer)"))
     t_layout = QVBoxLayout()
-    t_layout.addWidget(QLabel(_("Trace CPU cycles and open files (Root).")))
-    t_btn = QPushButton(_("Run Hel-trace"))
-    t_btn.clicked.connect(lambda: parent.run_terminal_cmd("sudo helwan-trace"))
+    t_layout.addWidget(QLabel(_("Fix you boot in live ISO")))
+    t_btn = QPushButton(_("hel-bootfix"))
+    t_btn.clicked.connect(lambda: parent.run_terminal_cmd("hel-bootfix"))
     t_layout.addWidget(t_btn)
     trace_group.setLayout(t_layout)
     layout.addWidget(trace_group)
 
+
+	 # --- 4. hel-netfix ---
+    trace_group = QGroupBox(_("Performance Tracer (Net Fixer)"))
+    t_layout = QVBoxLayout()
+    t_layout.addWidget(QLabel(_("fix the update and install probleames")))
+    t_btn = QPushButton(_("hel-netfix"))
+    t_btn.clicked.connect(lambda: parent.run_terminal_cmd("hel-netfix"))
+    t_layout.addWidget(t_btn)
+    trace_group.setLayout(t_layout)
+    layout.addWidget(trace_group)
+    
+    
     layout.addStretch(1)
     
     return tab
