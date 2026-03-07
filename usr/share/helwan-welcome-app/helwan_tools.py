@@ -14,24 +14,39 @@ def helwan_tools(parent, _):
     tab = QWidget()
     
     # ستايل هادي يتماشى مع واجهة النظام (بدون ألوان فاقعة)
+    # ستايل مرن يتماشى مع الـ Dark و Light Mode
     tab.setStyleSheet("""
         QGroupBox { 
-            border: 1px solid #ccc; 
-            border-radius: 5px; 
+            border: 1px solid rgba(150, 150, 150, 50); 
+            border-radius: 8px; 
             margin-top: 15px; 
             padding: 10px; 
-            font-weight: bold; 
+            font-weight: bold;
+            /* بيخلي العنوان يتبع لون النص الأساسي للنظام */
+            color: palette(text); 
         }
-        QLabel { color: #555; font-size: 12px; }
+        QLabel { 
+            color: palette(window-text); 
+            font-size: 12px; 
+            opacity: 0.8; /* بيخلي الكلام الوصفي أهدى شوية */
+        }
         QPushButton { 
             padding: 8px; 
-            border-radius: 3px; 
-            border: 1px solid #999; 
-            background-color: #f0f0f0;
+            border-radius: 5px; 
+            border: 1px solid rgba(100, 100, 100, 100);
+            /* استخدام palette(button) يخليه يتبع لون زراير السيستم */
+            background-color: palette(button);
+            color: palette(button-text);
             margin-top: 5px;
             font-size: 11px;
         }
-        QPushButton:hover { background-color: #e0e0e0; }
+        QPushButton:hover { 
+            /* تأثير بسيط عند الوقوف بالماوس يناسب الجهتين */
+            background-color: rgba(155, 155, 155, 40); 
+        }
+        QPushButton:pressed {
+            background-color: rgba(100, 100, 100, 60);
+        }
     """)
 
     layout = QVBoxLayout(tab)
