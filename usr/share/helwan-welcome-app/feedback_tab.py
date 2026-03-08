@@ -14,16 +14,23 @@ def create_feedback_tab(parent, _):
     layout = QVBoxLayout(tab)
     layout.setAlignment(Qt.AlignTop)
 
-    # --- 1. قسم تقييم النجوم ---
-    rating_group = QGroupBox(_("Rate Helwan Linux Distribution"))
-    rating_layout = QHBoxLayout()
-    rating_combo = QComboBox()
-    # إضافة النجوم كخيارات في القائمة المنسدلة
-    rating_combo.addItems(["⭐", "⭐⭐", "⭐⭐⭐", "⭐⭐⭐⭐", "⭐⭐⭐⭐⭐"])
-    rating_layout.addWidget(QLabel(_("Select rating:")))
-    rating_layout.addWidget(rating_combo)
-    rating_group.setLayout(rating_layout)
-    layout.addWidget(rating_group)
+    # --- 1. Distribution Critique Section ---
+    critique_group = QGroupBox(_("Distribution Critique"))
+    critique_layout = QHBoxLayout()
+    
+    # القائمة الجديدة التي تحتوي على أنواع النقد بدلاً من النجوم
+    type_combo = QComboBox()
+    type_combo.addItems([
+        "General Critique",
+        "Feature Request",
+        "Performance Issue",
+        "Bug Report"
+    ])
+    
+    critique_layout.addWidget(QLabel(_("Critique Type:")))
+    critique_layout.addWidget(type_combo)
+    critique_group.setLayout(critique_layout)
+    layout.addWidget(critique_group)
 
     # --- 2. قسم كتابة التعليقات ---
     comments_group = QGroupBox(_("Suggestions / Comments"))
@@ -46,27 +53,24 @@ def create_feedback_tab(parent, _):
 
     # الدالة التي تنفذ عملية الإرسال الفعلي
     def submit_feedback():
-        rating = rating_combo.currentText() # الحصول على التقييم المختار
-        comments = comments_text.toPlainText().strip() # الحصول على النص المكتوب
+        feedback_type = type_combo.currentText()
+        comments = comments_text.toPlainText().strip()
 
-        # التأكد أن المستخدم كتب شيئاً قبل الإرسال
         if not comments:
             QMessageBox.warning(parent, _("Empty feedback"), _("Please write something first."))
             return
 
-        # إذا اختار المستخدم إرسال عبر جيت هاب
+        # Subject for GitHub and Email
+        subject = f"Helwan Linux Critique: {feedback_type}"
+        
         if chk_github.isChecked():
-            # بناء رابط يفتح صفحة "Issue" جديدة في مستودع حلوان مع وضع النص تلقائياً
-            url = f"https://github.com/helwan-linux/helwan-feedback/issues/new?title=Feedback&body={quote_plus(comments)}"
+            url = f"https://github.com/helwan-linux/helwan-feedback/issues/new?title={quote_plus(subject)}&body={quote_plus(comments)}"
             webbrowser.open(url)
 
-        # إذا اختار المستخدم إرسال عبر البريد الإلكتروني
         if chk_email.isChecked():
-            # فتح برنامج الإيميل الافتراضي مع تجهيز العنوان والموضوع والنص
-            webbrowser.open(f"mailto:helwanlinux@gmail.com?subject=Feedback&body={quote_plus(comments)}")
+            webbrowser.open(f"mailto:helwanlinux@gmail.com?subject={quote_plus(subject)}&body={quote_plus(comments)}")
 
-        # إظهار رسالة شكر للمستخدم وتفريغ صندوق النص
-        QMessageBox.information(parent, _("Thank you"), _("Feedback sent!"))
+        QMessageBox.information(parent, _("Thank you"), _("Your critique has been sent!"))
         comments_text.clear()
 
     # زر "إرسال" النهائي
