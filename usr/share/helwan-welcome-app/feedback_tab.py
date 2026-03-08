@@ -15,7 +15,7 @@ def create_feedback_tab(parent, _):
     layout.setAlignment(Qt.AlignTop)
 
     # --- 1. قسم تقييم النجوم ---
-    rating_group = QGroupBox(_("Rate Your Experience"))
+    rating_group = QGroupBox(_("Rate Helwan Linux Distribution"))
     rating_layout = QHBoxLayout()
     rating_combo = QComboBox()
     # إضافة النجوم كخيارات في القائمة المنسدلة
@@ -29,7 +29,7 @@ def create_feedback_tab(parent, _):
     comments_group = QGroupBox(_("Suggestions / Comments"))
     comments_layout = QVBoxLayout()
     comments_text = QTextEdit() # صندوق نص كبير للكتابة
-    comments_text.setPlaceholderText(_("Write your feedback here...")) # نص توضيحي يختفي عند الكتابة
+    comments_text.setPlaceholderText(_("Tell us your opinion about the system, performance, or any issues you faced......")) # نص توضيحي يختفي عند الكتابة
     comments_layout.addWidget(comments_text)
     comments_group.setLayout(comments_layout)
     layout.addWidget(comments_group)
