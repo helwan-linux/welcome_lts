@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,7 +15,9 @@ msgstr "שפת היישום:"
 msgid "Application Theme:"
 msgstr "ערכת נושא היישום:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
 msgstr "שפת היישום שונתה. ייתכן שחלק מהשינויים ידרשו הפעלה מחדש של היישום."
 
 msgid "Apply System Language"
@@ -26,7 +29,9 @@ msgstr "שטח דיסק זמין:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "נקה חבילות ישנות (השאר את 2 הגרסאות האחרונות)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
 msgstr "נקה מטמון Pacman (מלא) - אזהרה! פעולה זו תסיר את כל החבילות שהורדו."
 
 msgid "Cleanup Done"
@@ -86,7 +91,9 @@ msgstr "מעבד:"
 msgid "RAM:"
 msgstr "זיכרון RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
 msgstr "הסר חבילות יתומות - חבילות שלא נדרשות עוד על ידי חבילה מותקנת."
 
 msgid "Remove Sync Folders"
@@ -137,11 +144,19 @@ msgstr "שפת מערכת:"
 msgid "System Updates"
 msgstr "עדכוני מערכת"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "שפת המערכת הוחלה בהצלחה. ייתכן שתצטרך להפעיל מחדש את המערכת כדי שהשינויים ייכנסו לתוקף במלואם."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"שפת המערכת הוחלה בהצלחה. ייתכן שתצטרך להפעיל מחדש את המערכת כדי שהשינויים "
+"ייכנסו לתוקף במלואם."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "פעולה זו דורשת הרשאות מנהל כדי להסיר את תיקיית הסינכרון. ייתכן שתתבקש להזין את סיסמתך."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"פעולה זו דורשת הרשאות מנהל כדי להסיר את תיקיית הסינכרון. ייתכן שתתבקש להזין "
+"את סיסמתך."
 
 msgid "Update System (Pacman)"
 msgstr "עדכן מערכת (Pacman)"
@@ -155,20 +170,232 @@ msgstr "ברוך הבא"
 msgid "Welcome to Helwan Linux"
 msgstr "ברוכים הבאים ל-Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "ברוכים הבאים לעולם Helwan Linux! ❤️\nאנחנו כאן כדי לעזור לך לבנות את החלומות שלך על היסוד החזק ביותר!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"ברוכים הבאים לעולם Helwan Linux! ❤️\n"
+"אנחנו כאן כדי לעזור לך לבנות את החלומות שלך על היסוד החזק ביותר!"
 
 msgid "Yay is not installed."
 msgstr "Yay אינו מותקן."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "אתה עומד להריץ את הפקודות הבאות עם הרשאות מנהל:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"אתה עומד להריץ את הפקודות הבאות עם הרשאות מנהל:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nהאם אתה בטוח שברצונך להמשיך?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"האם אתה בטוח שברצונך להמשיך?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "הפקודה pkexec לא נמצאה. ודא ש-polkit מותקן."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
 msgstr "xfce4-terminal אינו מותקן. אנא התקן את xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "אירעה שגיאה בלתי צפויה:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Bluetooth כבוי כעת. להפעיל אותו?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth מופעל כעת. לכבות אותו?"
+
+msgid "Bug Report"
+msgstr "דיווח על באג"
+
+msgid "Check & Fix Packages"
+msgstr "בדיקה ותיקון של חבילות"
+
+msgid "Check Packages"
+msgstr "בדיקת חבילות"
+
+msgid "Could not verify current system language:\n"
+msgstr "לא ניתן לאמת את שפת המערכת הנוכחית:\n"
+
+msgid "Critique Type:"
+msgstr "סוג הביקורת:"
+
+msgid "Distribution Critique"
+msgstr "ביקורת על ההפצה"
+
+msgid "Email"
+msgstr "אימייל"
+
+msgid "Empty feedback"
+msgstr "משוב ריק"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "הפעלה / כיבוי של Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "החלת שפת המערכת נכשלה:\n"
+
+msgid "Feature Request"
+msgstr "בקשת תכונה"
+
+msgid "Feedback"
+msgstr "משוב"
+
+msgid "Fix update and install problems"
+msgstr "תיקון בעיות עדכון והתקנה"
+
+msgid "Fix your boot in live ISO"
+msgstr "תקן את האתחול שלך מתוך Live ISO"
+
+msgid "General Critique"
+msgstr "ביקורת כללית"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "תקינות החומרה ובדיקת מערכת."
+
+msgid "Helwan System Diagnostics"
+msgstr "אבחון מערכת Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "התקנת Helwan Linux"
+
+msgid "Install Linux"
+msgstr "התקנת Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "מתקין את גרעין Linux"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "מתקין את גרעין Linux Zen"
+
+msgid "Launch Manager"
+msgstr "הפעלת המנהל"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "ניהול זיקת מעבד, קלט/פלט ורשת."
+
+msgid "No Change Needed"
+msgstr "אין צורך בשינוי"
+
+msgid "Partition Manager (GParted)"
+msgstr "מנהל מחיצות (GParted)"
+
+msgid "Performance Issue"
+msgstr "בעיית ביצועים"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "עוקב ביצועים (מתקן אתחול)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "עוקב ביצועים (מתקן רשת)"
+
+msgid "Please select a valid system language."
+msgstr "נא לבחור שפת מערכת חוקית."
+
+msgid "Please write something first."
+msgstr "נא לכתוב משהו קודם."
+
+msgid "Process Manager (GUI)"
+msgstr "מנהל תהליכים (GUI)"
+
+msgid "Quick Fixes"
+msgstr "תיקונים מהירים"
+
+msgid "Rebuild Initramfs"
+msgstr "בנייה מחדש של initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "בנייה מחדש של initramfs עבור LTS"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"כלי המערכת הנדרשים לא נמצאו. ודא ש-'pkexec', 'sed' ו-'locale-gen' מותקנים."
+
+msgid "Restart Network"
+msgstr "הפעלה מחדש של הרשת"
+
+msgid "Run Momo"
+msgstr "הרצת Momo"
+
+msgid "Send Options"
+msgstr "אפשרויות שליחה"
+
+msgid "Submit Feedback"
+msgstr "שליחת משוב"
+
+msgid "Suggestions / Comments"
+msgstr "הצעות / הערות"
+
+msgid "System Doctor (Momo)"
+msgstr "רופא המערכת (Momo)"
+
+msgid "System Services"
+msgstr "שירותי מערכת"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"שפת המערכת שונתה בהצלחה. נא להפעיל מחדש את המערכת כדי להחיל את השינויים."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"ספרו לנו מה דעתכם על המערכת, על הביצועים או על כל בעיה שנתקלתם בה......"
+
+msgid "Thank you"
+msgstr "תודה"
+
+msgid "The selected language is already active."
+msgstr "השפה שנבחרה כבר פעילה."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "פעולה זו תבדוק את כל החבילות המותקנות לאיתור בעיות שלמות."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "פעולה זו תבנה מחדש את initramfs במיוחד עבור גרעין LTS."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "פעולה זו תיצור מחדש את תצורת GRUB."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr "פעולה זו תפעיל מחדש את NetworkManager. ייתכן שהחיבור שלך ינותק לרגע."
+
+msgid "Trace"
+msgstr "מעקב"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "לא ניתן לזהות את מצב שירות ה-Bluetooth."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "עדכון מטען האתחול (GRUB)"
+
+msgid "Update GRUB"
+msgstr "עדכון GRUB"
+
+msgid "Warning"
+msgstr "אזהרה"
+
+msgid "Your critique has been sent!"
+msgstr "הביקורת שלך נשלחה!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

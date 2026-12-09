@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,7 +15,9 @@ msgstr ""
 msgid "Application Theme:"
 msgstr ""
 
-msgid "Application language has been changed. Some changes may require an application restart."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
 msgstr ""
 
 msgid "Apply System Language"
@@ -26,7 +29,9 @@ msgstr ""
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr ""
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
 msgstr ""
 
 msgid "Cleanup Done"
@@ -86,7 +91,9 @@ msgstr ""
 msgid "RAM:"
 msgstr ""
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
 msgstr ""
 
 msgid "Remove Sync Folders"
@@ -137,10 +144,14 @@ msgstr ""
 msgid "System Updates"
 msgstr ""
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
 msgstr ""
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
 msgstr ""
 
 msgid "Update System (Pacman)"
@@ -155,20 +166,222 @@ msgstr ""
 msgid "Welcome to Helwan Linux"
 msgstr ""
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
 msgstr ""
 
 msgid "Yay is not installed."
 msgstr ""
 
-msgid "You are about to run the following commands with root privileges:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
 msgstr ""
 
-msgid "\n\nAre you sure you want to continue?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
 msgstr ""
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr ""
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
+msgstr ""
+
+msgid "An unexpected error occurred:\n"
+msgstr ""
+
+msgid "Bluetooth"
+msgstr ""
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr ""
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr ""
+
+msgid "Bug Report"
+msgstr ""
+
+msgid "Check & Fix Packages"
+msgstr ""
+
+msgid "Check Packages"
+msgstr ""
+
+msgid "Could not verify current system language:\n"
+msgstr ""
+
+msgid "Critique Type:"
+msgstr ""
+
+msgid "Distribution Critique"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Empty feedback"
+msgstr ""
+
+msgid "Enable / Disable Bluetooth"
+msgstr ""
+
+msgid "Failed to apply system language:\n"
+msgstr ""
+
+msgid "Feature Request"
+msgstr ""
+
+msgid "Feedback"
+msgstr ""
+
+msgid "Fix update and install problems"
+msgstr ""
+
+msgid "Fix your boot in live ISO"
+msgstr ""
+
+msgid "General Critique"
+msgstr ""
+
+msgid "GitHub"
+msgstr ""
+
+msgid "Hardware health and system checkup."
+msgstr ""
+
+msgid "Helwan System Diagnostics"
+msgstr ""
+
+msgid "Install Helwan Linux"
+msgstr ""
+
+msgid "Install Linux"
+msgstr ""
+
+msgid "Installing Linux Kernel"
+msgstr ""
+
+msgid "Installing Linux Zen Kernel"
+msgstr ""
+
+msgid "Launch Manager"
+msgstr ""
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr ""
+
+msgid "No Change Needed"
+msgstr ""
+
+msgid "Partition Manager (GParted)"
+msgstr ""
+
+msgid "Performance Issue"
+msgstr ""
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr ""
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr ""
+
+msgid "Please select a valid system language."
+msgstr ""
+
+msgid "Please write something first."
+msgstr ""
+
+msgid "Process Manager (GUI)"
+msgstr ""
+
+msgid "Quick Fixes"
+msgstr ""
+
+msgid "Rebuild Initramfs"
+msgstr ""
+
+msgid "Rebuild LTS Initramfs"
+msgstr ""
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+
+msgid "Restart Network"
+msgstr ""
+
+msgid "Run Momo"
+msgstr ""
+
+msgid "Send Options"
+msgstr ""
+
+msgid "Submit Feedback"
+msgstr ""
+
+msgid "Suggestions / Comments"
+msgstr ""
+
+msgid "System Doctor (Momo)"
+msgstr ""
+
+msgid "System Services"
+msgstr ""
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+
+msgid "Thank you"
+msgstr ""
+
+msgid "The selected language is already active."
+msgstr ""
+
+msgid "This will check all installed packages for integrity issues."
+msgstr ""
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr ""
+
+msgid "This will regenerate GRUB configuration."
+msgstr ""
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+
+msgid "Trace"
+msgstr ""
+
+msgid "Unable to detect Bluetooth service status."
+msgstr ""
+
+msgid "Update Bootloader (GRUB)"
+msgstr ""
+
+msgid "Update GRUB"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Your critique has been sent!"
+msgstr ""
+
+msgid "hel-bootfix"
+msgstr ""
+
+msgid "hel-netfix"
 msgstr ""

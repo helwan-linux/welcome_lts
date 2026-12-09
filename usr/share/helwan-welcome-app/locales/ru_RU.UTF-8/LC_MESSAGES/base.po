@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Язык приложения:"
 msgid "Application Theme:"
 msgstr "Тема приложения:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Язык приложения был изменен. Некоторые изменения могут потребовать перезапуска приложения."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Язык приложения был изменен. Некоторые изменения могут потребовать "
+"перезапуска приложения."
 
 msgid "Apply System Language"
 msgstr "Применить язык системы"
@@ -26,8 +31,12 @@ msgstr "Доступное место на диске:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Очистить старые пакеты (сохранить последние 2 версии)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Очистить кэш Pacman (полностью) - Внимание! Это удалит все загруженные пакеты."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Очистить кэш Pacman (полностью) - Внимание! Это удалит все загруженные "
+"пакеты."
 
 msgid "Cleanup Done"
 msgstr "Очистка завершена"
@@ -86,8 +95,12 @@ msgstr "Процессор:"
 msgid "RAM:"
 msgstr "ОЗУ:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Удалить осиротевшие пакеты - пакеты, которые больше не требуются ни одному установленному пакету."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Удалить осиротевшие пакеты - пакеты, которые больше не требуются ни одному "
+"установленному пакету."
 
 msgid "Remove Sync Folders"
 msgstr "Удалить папки синхронизации"
@@ -137,11 +150,19 @@ msgstr "Язык системы:"
 msgid "System Updates"
 msgstr "Обновления системы"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Язык системы успешно применен. Для полного вступления изменений в силу может потребоваться перезагрузка системы."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Язык системы успешно применен. Для полного вступления изменений в силу может"
+" потребоваться перезагрузка системы."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Это действие требует прав администратора для удаления папки синхронизации. Вас могут попросить ввести пароль."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Это действие требует прав администратора для удаления папки синхронизации. "
+"Вас могут попросить ввести пароль."
 
 msgid "Update System (Pacman)"
 msgstr "Обновить систему (Pacman)"
@@ -155,20 +176,236 @@ msgstr "Добро пожаловать"
 msgid "Welcome to Helwan Linux"
 msgstr "Добро пожаловать в Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Добро пожаловать в мир Helwan Linux! ❤️\nМы здесь, чтобы помочь вам построить ваши мечты на самом прочном фундаменте!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Добро пожаловать в мир Helwan Linux! ❤️\n"
+"Мы здесь, чтобы помочь вам построить ваши мечты на самом прочном фундаменте!"
 
 msgid "Yay is not installed."
 msgstr "Yay не установлен."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Вы собираетесь выполнить следующие команды с правами root:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Вы собираетесь выполнить следующие команды с правами root:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nВы уверены, что хотите продолжить?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Вы уверены, что хотите продолжить?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "Команда pkexec не найдена. Убедитесь, что polkit установлен."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
 msgstr "xfce4-terminal не установлен. Пожалуйста, установите xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Произошла непредвиденная ошибка:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Bluetooth сейчас отключён. Включить его?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth сейчас включён. Отключить его?"
+
+msgid "Bug Report"
+msgstr "Сообщение об ошибке"
+
+msgid "Check & Fix Packages"
+msgstr "Проверить и исправить пакеты"
+
+msgid "Check Packages"
+msgstr "Проверить пакеты"
+
+msgid "Could not verify current system language:\n"
+msgstr "Не удалось проверить текущий язык системы:\n"
+
+msgid "Critique Type:"
+msgstr "Тип отзыва:"
+
+msgid "Distribution Critique"
+msgstr "Отзыв о дистрибутиве"
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid "Empty feedback"
+msgstr "Пустой отзыв"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Включить / отключить Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "Не удалось применить язык системы:\n"
+
+msgid "Feature Request"
+msgstr "Запрос функции"
+
+msgid "Feedback"
+msgstr "Обратная связь"
+
+msgid "Fix update and install problems"
+msgstr "Исправление проблем с обновлением и установкой"
+
+msgid "Fix your boot in live ISO"
+msgstr "Исправьте загрузку с live ISO"
+
+msgid "General Critique"
+msgstr "Общий отзыв"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Состояние оборудования и проверка системы."
+
+msgid "Helwan System Diagnostics"
+msgstr "Диагностика системы Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "Установить Helwan Linux"
+
+msgid "Install Linux"
+msgstr "Установить Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "Установка ядра Linux"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Установка ядра Linux Zen"
+
+msgid "Launch Manager"
+msgstr "Запустить диспетчер"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Управление привязкой к ЦП, вводом-выводом и сетью."
+
+msgid "No Change Needed"
+msgstr "Изменения не требуются"
+
+msgid "Partition Manager (GParted)"
+msgstr "Менеджер разделов (GParted)"
+
+msgid "Performance Issue"
+msgstr "Проблема с производительностью"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Трассировщик производительности (исправление загрузки)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Трассировщик производительности (исправление сети)"
+
+msgid "Please select a valid system language."
+msgstr "Пожалуйста, выберите допустимый язык системы."
+
+msgid "Please write something first."
+msgstr "Пожалуйста, сначала напишите что-нибудь."
+
+msgid "Process Manager (GUI)"
+msgstr "Диспетчер процессов (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Быстрые исправления"
+
+msgid "Rebuild Initramfs"
+msgstr "Пересобрать initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Пересобрать initramfs для LTS"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Не найдены необходимые системные инструменты. Убедитесь, что установлены "
+"'pkexec', 'sed' и 'locale-gen'."
+
+msgid "Restart Network"
+msgstr "Перезапустить сеть"
+
+msgid "Run Momo"
+msgstr "Запустить Momo"
+
+msgid "Send Options"
+msgstr "Параметры отправки"
+
+msgid "Submit Feedback"
+msgstr "Отправить отзыв"
+
+msgid "Suggestions / Comments"
+msgstr "Предложения / комментарии"
+
+msgid "System Doctor (Momo)"
+msgstr "Доктор системы (Momo)"
+
+msgid "System Services"
+msgstr "Системные службы"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"Язык системы успешно изменён. Перезагрузите систему, чтобы применить "
+"изменения."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Расскажите нам, что вы думаете о системе, производительности или любых "
+"возникших проблемах......"
+
+msgid "Thank you"
+msgstr "Спасибо"
+
+msgid "The selected language is already active."
+msgstr "Выбранный язык уже активен."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "Это проверит целостность всех установленных пакетов."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Это пересоберёт initramfs специально для ядра LTS."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Это заново создаст конфигурацию GRUB."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Это перезапустит NetworkManager. Соединение может ненадолго прерваться."
+
+msgid "Trace"
+msgstr "Трассировка"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Не удалось определить состояние службы Bluetooth."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Обновить загрузчик (GRUB)"
+
+msgid "Update GRUB"
+msgstr "Обновить GRUB"
+
+msgid "Warning"
+msgstr "Предупреждение"
+
+msgid "Your critique has been sent!"
+msgstr "Ваш отзыв отправлен!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

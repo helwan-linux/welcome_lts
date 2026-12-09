@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "অ্যাপ্লিকেশন ভাষা:"
 msgid "Application Theme:"
 msgstr "অ্যাপ্লিকেশন থিম:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "অ্যাপ্লিকেশন ভাষা পরিবর্তন করা হয়েছে। কিছু পরিবর্তনের জন্য অ্যাপ্লিকেশনটি পুনরায় চালু করতে হতে পারে।"
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"অ্যাপ্লিকেশন ভাষা পরিবর্তন করা হয়েছে। কিছু পরিবর্তনের জন্য অ্যাপ্লিকেশনটি "
+"পুনরায় চালু করতে হতে পারে।"
 
 msgid "Apply System Language"
 msgstr "সিস্টেম ভাষা প্রয়োগ করুন"
@@ -26,8 +31,12 @@ msgstr "উপলব্ধ ডিস্ক স্থান:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "পুরানো প্যাকেজ পরিষ্কার করুন (সর্বশেষ ২ সংস্করণ রাখুন)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "প্যাকম্যান ক্যাশে পরিষ্কার করুন (সম্পূর্ণ) - সতর্কতা! এটি সমস্ত ডাউনলোড করা প্যাকেজ মুছে ফেলবে।"
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"প্যাকম্যান ক্যাশে পরিষ্কার করুন (সম্পূর্ণ) - সতর্কতা! এটি সমস্ত ডাউনলোড করা "
+"প্যাকেজ মুছে ফেলবে।"
 
 msgid "Cleanup Done"
 msgstr "পরিষ্কার সম্পন্ন হয়েছে"
@@ -86,8 +95,12 @@ msgstr "প্রসেসর:"
 msgid "RAM:"
 msgstr "র‍্যাম:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "অপর্ফান প্যাকেজ অপসারণ করুন - প্যাকেজ যা আর কোনও ইনস্টল করা প্যাকেজ দ্বারা প্রয়োজন হয় না।"
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"অপর্ফান প্যাকেজ অপসারণ করুন - প্যাকেজ যা আর কোনও ইনস্টল করা প্যাকেজ দ্বারা "
+"প্রয়োজন হয় না।"
 
 msgid "Remove Sync Folders"
 msgstr "সিঙ্ক ফোল্ডার অপসারণ করুন"
@@ -137,11 +150,19 @@ msgstr "সিস্টেম ভাষা:"
 msgid "System Updates"
 msgstr "সিস্টেম আপডেট"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "সিস্টেম ভাষা সফলভাবে প্রয়োগ করা হয়েছে। পরিবর্তনের সম্পূর্ণ প্রভাবের জন্য আপনাকে সিস্টেমটি পুনরায় চালু করতে হতে পারে।"
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"সিস্টেম ভাষা সফলভাবে প্রয়োগ করা হয়েছে। পরিবর্তনের সম্পূর্ণ প্রভাবের জন্য "
+"আপনাকে সিস্টেমটি পুনরায় চালু করতে হতে পারে।"
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "সিঙ্ক ফোল্ডার অপসারণ করতে প্রশাসক অনুমতি প্রয়োজন। আপনার পাসওয়ার্ড চাওয়া হতে পারে।"
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"সিঙ্ক ফোল্ডার অপসারণ করতে প্রশাসক অনুমতি প্রয়োজন। আপনার পাসওয়ার্ড চাওয়া "
+"হতে পারে।"
 
 msgid "Update System (Pacman)"
 msgstr "সিস্টেম আপডেট করুন (প্যাকম্যান)"
@@ -155,20 +176,238 @@ msgstr "স্বাগতম"
 msgid "Welcome to Helwan Linux"
 msgstr "হেলওয়ান লিনাক্স-এ স্বাগতম"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "হেলওয়ান লিনাক্সের জগতে স্বাগতম! ❤️\nআমরা এখানে আছি আপনাদের স্বপ্নগুলো সবচেয়ে মজবুত ভিত্তির উপর গড়ে তোলার জন্য!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"হেলওয়ান লিনাক্সের জগতে স্বাগতম! ❤️\n"
+"আমরা এখানে আছি আপনাদের স্বপ্নগুলো সবচেয়ে মজবুত ভিত্তির উপর গড়ে তোলার জন্য!"
 
 msgid "Yay is not installed."
 msgstr "ইয়ায় ইনস্টল করা নেই।"
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "আপনি নিম্নলিখিত কমান্ডগুলি রুট অনুমতিসহ চালাতে যাচ্ছেন:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"আপনি নিম্নলিখিত কমান্ডগুলি রুট অনুমতিসহ চালাতে যাচ্ছেন:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nআপনি কি চালিয়ে যেতে চান?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"আপনি কি চালিয়ে যেতে চান?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "pkexec কমান্ড পাওয়া যায়নি। নিশ্চিত করুন polkit ইনস্টল করা আছে।"
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
-msgstr "xfce4-terminal ইনস্টল করা নেই। অনুগ্রহ করে xfce4-terminal ইনস্টল করুন।"
+msgstr ""
+"xfce4-terminal ইনস্টল করা নেই। অনুগ্রহ করে xfce4-terminal ইনস্টল করুন।"
+
+msgid "An unexpected error occurred:\n"
+msgstr "একটি অপ্রত্যাশিত ত্রুটি ঘটেছে:\n"
+
+msgid "Bluetooth"
+msgstr "ব্লুটুথ"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "ব্লুটুথ বর্তমানে বন্ধ আছে। এটি চালু করবেন?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "ব্লুটুথ বর্তমানে চালু আছে। এটি বন্ধ করবেন?"
+
+msgid "Bug Report"
+msgstr "বাগ রিপোর্ট"
+
+msgid "Check & Fix Packages"
+msgstr "প্যাকেজ পরীক্ষা ও মেরামত করুন"
+
+msgid "Check Packages"
+msgstr "প্যাকেজ পরীক্ষা করুন"
+
+msgid "Could not verify current system language:\n"
+msgstr "বর্তমান সিস্টেম ভাষা যাচাই করা যায়নি:\n"
+
+msgid "Critique Type:"
+msgstr "সমালোচনার ধরন:"
+
+msgid "Distribution Critique"
+msgstr "ডিস্ট্রিবিউশন সমালোচনা"
+
+msgid "Email"
+msgstr "ইমেইল"
+
+msgid "Empty feedback"
+msgstr "খালি মতামত"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "ব্লুটুথ চালু / বন্ধ করুন"
+
+msgid "Failed to apply system language:\n"
+msgstr "সিস্টেম ভাষা প্রয়োগ করতে ব্যর্থ হয়েছে:\n"
+
+msgid "Feature Request"
+msgstr "ফিচারের অনুরোধ"
+
+msgid "Feedback"
+msgstr "মতামত"
+
+msgid "Fix update and install problems"
+msgstr "আপডেট ও ইনস্টলেশন সমস্যার সমাধান করুন"
+
+msgid "Fix your boot in live ISO"
+msgstr "লাইভ ISO থেকে আপনার বুট ঠিক করুন"
+
+msgid "General Critique"
+msgstr "সাধারণ সমালোচনা"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "হার্ডওয়্যারের অবস্থা ও সিস্টেম পরীক্ষা।"
+
+msgid "Helwan System Diagnostics"
+msgstr "Helwan সিস্টেম ডায়াগনস্টিকস"
+
+msgid "Install Helwan Linux"
+msgstr "Helwan Linux ইনস্টল করুন"
+
+msgid "Install Linux"
+msgstr "Linux ইনস্টল করুন"
+
+msgid "Installing Linux Kernel"
+msgstr "Linux কার্নেল ইনস্টল হচ্ছে"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Linux Zen কার্নেল ইনস্টল হচ্ছে"
+
+msgid "Launch Manager"
+msgstr "ম্যানেজার চালু করুন"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "CPU অ্যাফিনিটি, I/O এবং নেটওয়ার্ক পরিচালনা করুন।"
+
+msgid "No Change Needed"
+msgstr "কোনো পরিবর্তনের প্রয়োজন নেই"
+
+msgid "Partition Manager (GParted)"
+msgstr "পার্টিশন ম্যানেজার (GParted)"
+
+msgid "Performance Issue"
+msgstr "পারফরম্যান্স সমস্যা"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "পারফরম্যান্স ট্রেসার (বুট ফিক্সার)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "পারফরম্যান্স ট্রেসার (নেট ফিক্সার)"
+
+msgid "Please select a valid system language."
+msgstr "অনুগ্রহ করে একটি বৈধ সিস্টেম ভাষা নির্বাচন করুন।"
+
+msgid "Please write something first."
+msgstr "অনুগ্রহ করে আগে কিছু লিখুন।"
+
+msgid "Process Manager (GUI)"
+msgstr "প্রসেস ম্যানেজার (GUI)"
+
+msgid "Quick Fixes"
+msgstr "দ্রুত সমাধান"
+
+msgid "Rebuild Initramfs"
+msgstr "Initramfs পুনর্নির্মাণ করুন"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "LTS Initramfs পুনর্নির্মাণ করুন"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"প্রয়োজনীয় সিস্টেম টুল পাওয়া যায়নি। অনুগ্রহ করে নিশ্চিত করুন যে 'pkexec',"
+" 'sed' এবং 'locale-gen' ইনস্টল করা আছে।"
+
+msgid "Restart Network"
+msgstr "নেটওয়ার্ক রিস্টার্ট করুন"
+
+msgid "Run Momo"
+msgstr "Momo চালান"
+
+msgid "Send Options"
+msgstr "পাঠানোর বিকল্প"
+
+msgid "Submit Feedback"
+msgstr "মতামত জমা দিন"
+
+msgid "Suggestions / Comments"
+msgstr "পরামর্শ / মন্তব্য"
+
+msgid "System Doctor (Momo)"
+msgstr "সিস্টেম ডাক্তার (Momo)"
+
+msgid "System Services"
+msgstr "সিস্টেম সার্ভিস"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"সিস্টেম ভাষা সফলভাবে পরিবর্তিত হয়েছে। পরিবর্তনগুলো প্রয়োগ করতে অনুগ্রহ করে"
+" সিস্টেম রিস্টার্ট করুন।"
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"সিস্টেম, পারফরম্যান্স বা আপনার সম্মুখীন হওয়া যেকোনো সমস্যা সম্পর্কে আপনার "
+"মতামত জানান......"
+
+msgid "Thank you"
+msgstr "ধন্যবাদ"
+
+msgid "The selected language is already active."
+msgstr "নির্বাচিত ভাষাটি ইতিমধ্যেই সক্রিয় আছে।"
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "এটি ইনস্টল করা সমস্ত প্যাকেজের অখণ্ডতা সংক্রান্ত সমস্যা পরীক্ষা করবে।"
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "এটি বিশেষভাবে LTS কার্নেলের জন্য initramfs পুনর্নির্মাণ করবে।"
+
+msgid "This will regenerate GRUB configuration."
+msgstr "এটি GRUB কনফিগারেশন পুনরায় তৈরি করবে।"
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"এটি NetworkManager রিস্টার্ট করবে। আপনার সংযোগ কিছুক্ষণের জন্য বিচ্ছিন্ন হতে"
+" পারে।"
+
+msgid "Trace"
+msgstr "ট্রেস"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "ব্লুটুথ সার্ভিসের অবস্থা শনাক্ত করা যায়নি।"
+
+msgid "Update Bootloader (GRUB)"
+msgstr "বুটলোডার আপডেট করুন (GRUB)"
+
+msgid "Update GRUB"
+msgstr "GRUB আপডেট করুন"
+
+msgid "Warning"
+msgstr "সতর্কতা"
+
+msgid "Your critique has been sent!"
+msgstr "আপনার সমালোচনা পাঠানো হয়েছে!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

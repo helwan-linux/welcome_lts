@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Jazyk aplikácie:"
 msgid "Application Theme:"
 msgstr "Téma aplikácie:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Jazyk aplikácie bol zmenený. Niektoré zmeny môžu vyžadovať reštart aplikácie."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Jazyk aplikácie bol zmenený. Niektoré zmeny môžu vyžadovať reštart "
+"aplikácie."
 
 msgid "Apply System Language"
 msgstr "Použiť systémový jazyk"
@@ -26,8 +31,12 @@ msgstr "Dostupné miesto na disku:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Vyčistiť staré balíčky (ponechať posledné 2 verzie)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Vyčistiť vyrovnávaciu pamäť Pacmanu (úplne) - Upozornenie! Odstránia sa všetky stiahnuté balíčky."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Vyčistiť vyrovnávaciu pamäť Pacmanu (úplne) - Upozornenie! Odstránia sa "
+"všetky stiahnuté balíčky."
 
 msgid "Cleanup Done"
 msgstr "Čistenie dokončené"
@@ -86,8 +95,12 @@ msgstr "Procesor:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Odstrániť sirotie balíčky – balíčky, ktoré už nie sú potrebné žiadnym nainštalovaným balíčkom."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Odstrániť sirotie balíčky – balíčky, ktoré už nie sú potrebné žiadnym "
+"nainštalovaným balíčkom."
 
 msgid "Remove Sync Folders"
 msgstr "Odstrániť synchronizačné priečinky"
@@ -137,11 +150,19 @@ msgstr "Systémový jazyk:"
 msgid "System Updates"
 msgstr "Aktualizácie systému"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Systémový jazyk bol úspešne nastavený. Možno bude potrebné reštartovať systém, aby sa zmeny plne prejavili."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Systémový jazyk bol úspešne nastavený. Možno bude potrebné reštartovať "
+"systém, aby sa zmeny plne prejavili."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Táto akcia vyžaduje oprávnenia správcu na odstránenie synchronizačného priečinka. Môže byť vyžiadané vaše heslo."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Táto akcia vyžaduje oprávnenia správcu na odstránenie synchronizačného "
+"priečinka. Môže byť vyžiadané vaše heslo."
 
 msgid "Update System (Pacman)"
 msgstr "Aktualizovať systém (Pacman)"
@@ -155,20 +176,238 @@ msgstr "Vitajte"
 msgid "Welcome to Helwan Linux"
 msgstr "Vitajte v Helwan Linuxe"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Vitajte vo svete Helwan Linux! ❤️\nSme tu, aby sme vám pomohli postaviť vaše sny na najsilnejších základoch!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Vitajte vo svete Helwan Linux! ❤️\n"
+"Sme tu, aby sme vám pomohli postaviť vaše sny na najsilnejších základoch!"
 
 msgid "Yay is not installed."
 msgstr "Yay nie je nainštalovaný."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Chystáte sa spustiť nasledujúce príkazy s oprávneniami root:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Chystáte sa spustiť nasledujúce príkazy s oprávneniami root:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nSte si istý, že chcete pokračovať?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Ste si istý, že chcete pokračovať?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "Príkaz pkexec nebol nájdený. Uistite sa, že je nainštalovaný polkit."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
-msgstr "xfce4-terminal nie je nainštalovaný. Nainštalujte prosím xfce4-terminal."
+msgstr ""
+"xfce4-terminal nie je nainštalovaný. Nainštalujte prosím xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Vyskytla sa neočakávaná chyba:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Bluetooth je momentálne vypnutý. Chcete ho zapnúť?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth je momentálne zapnutý. Chcete ho vypnúť?"
+
+msgid "Bug Report"
+msgstr "Hlásenie chyby"
+
+msgid "Check & Fix Packages"
+msgstr "Skontrolovať a opraviť balíky"
+
+msgid "Check Packages"
+msgstr "Skontrolovať balíky"
+
+msgid "Could not verify current system language:\n"
+msgstr "Aktuálny jazyk systému sa nepodarilo overiť:\n"
+
+msgid "Critique Type:"
+msgstr "Typ kritiky:"
+
+msgid "Distribution Critique"
+msgstr "Kritika distribúcie"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Empty feedback"
+msgstr "Prázdna spätná väzba"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Zapnúť / vypnúť Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "Jazyk systému sa nepodarilo použiť:\n"
+
+msgid "Feature Request"
+msgstr "Žiadosť o funkciu"
+
+msgid "Feedback"
+msgstr "Spätná väzba"
+
+msgid "Fix update and install problems"
+msgstr "Opraviť problémy s aktualizáciou a inštaláciou"
+
+msgid "Fix your boot in live ISO"
+msgstr "Opravte zavádzanie z live ISO"
+
+msgid "General Critique"
+msgstr "Všeobecná kritika"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Stav hardvéru a kontrola systému."
+
+msgid "Helwan System Diagnostics"
+msgstr "Diagnostika systému Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "Inštalovať Helwan Linux"
+
+msgid "Install Linux"
+msgstr "Inštalovať Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "Inštaluje sa jadro Linuxu"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Inštaluje sa jadro Linux Zen"
+
+msgid "Launch Manager"
+msgstr "Spustiť správcu"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Spravujte afinitu procesora, I/O a sieť."
+
+msgid "No Change Needed"
+msgstr "Zmena nie je potrebná"
+
+msgid "Partition Manager (GParted)"
+msgstr "Správca oddielov (GParted)"
+
+msgid "Performance Issue"
+msgstr "Problém s výkonom"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Sledovač výkonu (oprava zavádzania)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Sledovač výkonu (oprava siete)"
+
+msgid "Please select a valid system language."
+msgstr "Vyberte platný jazyk systému."
+
+msgid "Please write something first."
+msgstr "Najprv niečo napíšte."
+
+msgid "Process Manager (GUI)"
+msgstr "Správca procesov (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Rýchle opravy"
+
+msgid "Rebuild Initramfs"
+msgstr "Znova zostaviť initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Znova zostaviť initramfs pre LTS"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Požadované systémové nástroje sa nenašli. Uistite sa, že sú nainštalované "
+"'pkexec', 'sed' a 'locale-gen'."
+
+msgid "Restart Network"
+msgstr "Reštartovať sieť"
+
+msgid "Run Momo"
+msgstr "Spustiť Momo"
+
+msgid "Send Options"
+msgstr "Možnosti odoslania"
+
+msgid "Submit Feedback"
+msgstr "Odoslať spätnú väzbu"
+
+msgid "Suggestions / Comments"
+msgstr "Návrhy / komentáre"
+
+msgid "System Doctor (Momo)"
+msgstr "Lekár systému (Momo)"
+
+msgid "System Services"
+msgstr "Systémové služby"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"Jazyk systému bol úspešne zmenený. Ak chcete zmeny použiť, reštartujte "
+"systém."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Povedzte nám svoj názor na systém, výkon alebo akékoľvek problémy, ktoré ste"
+" mali......"
+
+msgid "Thank you"
+msgstr "Ďakujeme"
+
+msgid "The selected language is already active."
+msgstr "Vybraný jazyk je už aktívny."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "Týmto sa skontroluje integrita všetkých nainštalovaných balíkov."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Týmto sa initramfs znova zostaví špeciálne pre jadro LTS."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Týmto sa znova vygeneruje konfigurácia GRUB."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Týmto sa reštartuje NetworkManager. Vaše pripojenie sa môže nakrátko "
+"prerušiť."
+
+msgid "Trace"
+msgstr "Sledovanie"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Stav služby Bluetooth sa nepodarilo zistiť."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Aktualizovať zavádzač (GRUB)"
+
+msgid "Update GRUB"
+msgstr "Aktualizovať GRUB"
+
+msgid "Warning"
+msgstr "Upozornenie"
+
+msgid "Your critique has been sent!"
+msgstr "Vaša kritika bola odoslaná!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

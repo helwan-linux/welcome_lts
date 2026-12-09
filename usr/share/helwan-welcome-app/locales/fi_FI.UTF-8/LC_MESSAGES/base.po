@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Sovelluksen kieli:"
 msgid "Application Theme:"
 msgstr "Sovelluksen teema:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Sovelluksen kieli on vaihdettu. Jotkut muutokset saattavat vaatia sovelluksen uudelleenkäynnistyksen."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Sovelluksen kieli on vaihdettu. Jotkut muutokset saattavat vaatia "
+"sovelluksen uudelleenkäynnistyksen."
 
 msgid "Apply System Language"
 msgstr "Käytä järjestelmän kieltä"
@@ -26,8 +31,12 @@ msgstr "Vapaa levytila:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Puhdista vanhat paketit (säilytä viimeiset 2 versiota)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Tyhjennä Pacmanin välimuisti (täysi) - Varoitus! Tämä poistaa kaikki ladatut paketit."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Tyhjennä Pacmanin välimuisti (täysi) - Varoitus! Tämä poistaa kaikki ladatut"
+" paketit."
 
 msgid "Cleanup Done"
 msgstr "Siivous valmis"
@@ -86,8 +95,12 @@ msgstr "Suoritin:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Poista orpokkeet paketit - paketit, joita mikään asennettu paketti ei enää tarvitse."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Poista orpokkeet paketit - paketit, joita mikään asennettu paketti ei enää "
+"tarvitse."
 
 msgid "Remove Sync Folders"
 msgstr "Poista synkronointikansiot"
@@ -137,11 +150,20 @@ msgstr "Järjestelmän kieli:"
 msgid "System Updates"
 msgstr "Järjestelmän päivitykset"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Järjestelmän kieli otettiin käyttöön onnistuneesti. Saatat joutua käynnistämään järjestelmän uudelleen, jotta muutokset tulevat täysin voimaan."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Järjestelmän kieli otettiin käyttöön onnistuneesti. Saatat joutua "
+"käynnistämään järjestelmän uudelleen, jotta muutokset tulevat täysin "
+"voimaan."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Tämän toiminnon suorittamiseen tarvitaan järjestelmänvalvojan oikeudet synkronointikansion poistamiseen. Saatat joutua antamaan salasanasi."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Tämän toiminnon suorittamiseen tarvitaan järjestelmänvalvojan oikeudet "
+"synkronointikansion poistamiseen. Saatat joutua antamaan salasanasi."
 
 msgid "Update System (Pacman)"
 msgstr "Päivitä järjestelmä (Pacman)"
@@ -155,20 +177,238 @@ msgstr "Tervetuloa"
 msgid "Welcome to Helwan Linux"
 msgstr "Tervetuloa Helwan Linuxiin"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Tervetuloa Helwan Linuxin maailmaan! ❤️\nOlemme täällä auttamassa sinua rakentamaan unelmasi vahvimmalle perustalle!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Tervetuloa Helwan Linuxin maailmaan! ❤️\n"
+"Olemme täällä auttamassa sinua rakentamaan unelmasi vahvimmalle perustalle!"
 
 msgid "Yay is not installed."
 msgstr "Yay ei ole asennettu."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Aiot suorittaa seuraavat komennot pääkäyttäjän oikeuksilla:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Aiot suorittaa seuraavat komennot pääkäyttäjän oikeuksilla:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nHaluatko varmasti jatkaa?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Haluatko varmasti jatkaa?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "pkexec-komentoa ei löydy. Varmista, että polkit on asennettu."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
 msgstr "xfce4-terminal ei ole asennettu. Asenna xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Tapahtui odottamaton virhe:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr ""
+"Bluetooth on tällä hetkellä pois käytöstä. Haluatko ottaa sen käyttöön?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth on tällä hetkellä käytössä. Haluatko poistaa sen käytöstä?"
+
+msgid "Bug Report"
+msgstr "Virheraportti"
+
+msgid "Check & Fix Packages"
+msgstr "Tarkista ja korjaa paketit"
+
+msgid "Check Packages"
+msgstr "Tarkista paketit"
+
+msgid "Could not verify current system language:\n"
+msgstr "Nykyisen järjestelmäkielen tarkistaminen epäonnistui:\n"
+
+msgid "Critique Type:"
+msgstr "Arvostelun tyyppi:"
+
+msgid "Distribution Critique"
+msgstr "Jakelun arvostelu"
+
+msgid "Email"
+msgstr "Sähköposti"
+
+msgid "Empty feedback"
+msgstr "Tyhjä palaute"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Ota Bluetooth käyttöön / pois käytöstä"
+
+msgid "Failed to apply system language:\n"
+msgstr "Järjestelmäkielen käyttöönotto epäonnistui:\n"
+
+msgid "Feature Request"
+msgstr "Ominaisuuspyyntö"
+
+msgid "Feedback"
+msgstr "Palaute"
+
+msgid "Fix update and install problems"
+msgstr "Korjaa päivitys- ja asennusongelmat"
+
+msgid "Fix your boot in live ISO"
+msgstr "Korjaa käynnistys live-ISO:sta"
+
+msgid "General Critique"
+msgstr "Yleinen arvostelu"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Laitteiston kunto ja järjestelmän tarkistus."
+
+msgid "Helwan System Diagnostics"
+msgstr "Helwanin järjestelmädiagnostiikka"
+
+msgid "Install Helwan Linux"
+msgstr "Asenna Helwan Linux"
+
+msgid "Install Linux"
+msgstr "Asenna Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "Asennetaan Linux-ydintä"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Asennetaan Linux Zen -ydintä"
+
+msgid "Launch Manager"
+msgstr "Käynnistä hallinta"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Hallitse suorittimen affiniteettia, I/O:ta ja verkkoa."
+
+msgid "No Change Needed"
+msgstr "Muutosta ei tarvita"
+
+msgid "Partition Manager (GParted)"
+msgstr "Osionhallinta (GParted)"
+
+msgid "Performance Issue"
+msgstr "Suorituskykyongelma"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Suorituskykyjäljitin (käynnistyksen korjaus)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Suorituskykyjäljitin (verkon korjaus)"
+
+msgid "Please select a valid system language."
+msgstr "Valitse kelvollinen järjestelmän kieli."
+
+msgid "Please write something first."
+msgstr "Kirjoita ensin jotain."
+
+msgid "Process Manager (GUI)"
+msgstr "Prosessienhallinta (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Pikakorjaukset"
+
+msgid "Rebuild Initramfs"
+msgstr "Rakenna initramfs uudelleen"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Rakenna LTS-initramfs uudelleen"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Tarvittavia järjestelmätyökaluja ei löytynyt. Varmista, että 'pkexec', 'sed'"
+" ja 'locale-gen' on asennettu."
+
+msgid "Restart Network"
+msgstr "Käynnistä verkko uudelleen"
+
+msgid "Run Momo"
+msgstr "Suorita Momo"
+
+msgid "Send Options"
+msgstr "Lähetysvaihtoehdot"
+
+msgid "Submit Feedback"
+msgstr "Lähetä palaute"
+
+msgid "Suggestions / Comments"
+msgstr "Ehdotukset / kommentit"
+
+msgid "System Doctor (Momo)"
+msgstr "Järjestelmälääkäri (Momo)"
+
+msgid "System Services"
+msgstr "Järjestelmäpalvelut"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"Järjestelmän kieli vaihdettiin onnistuneesti. Käynnistä järjestelmä "
+"uudelleen ottaaksesi muutokset käyttöön."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Kerro meille mielipiteesi järjestelmästä, suorituskyvystä tai kohtaamistasi "
+"ongelmista......"
+
+msgid "Thank you"
+msgstr "Kiitos"
+
+msgid "The selected language is already active."
+msgstr "Valittu kieli on jo käytössä."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "Tämä tarkistaa kaikkien asennettujen pakettien eheyden."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Tämä rakentaa initramfs-levykuvan uudelleen erityisesti LTS-ytimelle."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Tämä luo GRUB-asetukset uudelleen."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Tämä käynnistää NetworkManagerin uudelleen. Yhteytesi saattaa katketa "
+"hetkeksi."
+
+msgid "Trace"
+msgstr "Jäljitys"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Bluetooth-palvelun tilaa ei voitu selvittää."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Päivitä käynnistyslatain (GRUB)"
+
+msgid "Update GRUB"
+msgstr "Päivitä GRUB"
+
+msgid "Warning"
+msgstr "Varoitus"
+
+msgid "Your critique has been sent!"
+msgstr "Arvostelusi on lähetetty!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

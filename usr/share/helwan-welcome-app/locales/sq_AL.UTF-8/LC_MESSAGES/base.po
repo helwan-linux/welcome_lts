@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Gjuha e Aplikacionit:"
 msgid "Application Theme:"
 msgstr "Tema e Aplikacionit:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Gjuha e aplikacionit është ndryshuar. Disa ndryshime mund të kërkojnë rindezje të aplikacionit."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Gjuha e aplikacionit është ndryshuar. Disa ndryshime mund të kërkojnë "
+"rindezje të aplikacionit."
 
 msgid "Apply System Language"
 msgstr "Zbato Gjuhën e Sistemit"
@@ -26,8 +31,12 @@ msgstr "Hapësira në Disk në Dispozicion:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Pastro Paketat e Vjetra (Mbaj 2 Versionet e Fundit)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Pastro Cache-in e Pacman (E plotë) - Kujdes! Do të fshijë të gjitha paketat e shkarkuara."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Pastro Cache-in e Pacman (E plotë) - Kujdes! Do të fshijë të gjitha paketat "
+"e shkarkuara."
 
 msgid "Cleanup Done"
 msgstr "Pastrimi U Krye"
@@ -86,8 +95,12 @@ msgstr "Procesori:"
 msgid "RAM:"
 msgstr "RAM-i:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Hiq Paketat Jetimë - Paketa që nuk kërkohen më nga asnjë paketë tjetër e instaluar."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Hiq Paketat Jetimë - Paketa që nuk kërkohen më nga asnjë paketë tjetër e "
+"instaluar."
 
 msgid "Remove Sync Folders"
 msgstr "Hiq Dosjet e Sinkronizimit"
@@ -137,11 +150,19 @@ msgstr "Gjuha e Sistemit:"
 msgid "System Updates"
 msgstr "Përditësime të Sistemit"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Gjuha e sistemit u aplikua me sukses. Mund të keni nevojë të rinisni sistemin që ndryshimet të hyjnë plotësisht në fuqi."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Gjuha e sistemit u aplikua me sukses. Mund të keni nevojë të rinisni "
+"sistemin që ndryshimet të hyjnë plotësisht në fuqi."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Kjo veprim kërkon të drejta administratori për të hequr dosjen e sinkronizimit. Mund të kërkohet fjalëkalimi juaj."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Kjo veprim kërkon të drejta administratori për të hequr dosjen e "
+"sinkronizimit. Mund të kërkohet fjalëkalimi juaj."
 
 msgid "Update System (Pacman)"
 msgstr "Përditëso Sistemin (Pacman)"
@@ -155,20 +176,240 @@ msgstr "Mirësevini"
 msgid "Welcome to Helwan Linux"
 msgstr "Mirësevini në Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Mirësevini në botën e Helwan Linux! ❤️\nNe jemi këtu për t'ju ndihmuar të ndërtoni ëndrrat tuaja mbi bazën më të fortë!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Mirësevini në botën e Helwan Linux! ❤️\n"
+"Ne jemi këtu për t'ju ndihmuar të ndërtoni ëndrrat tuaja mbi bazën më të fortë!"
 
 msgid "Yay is not installed."
 msgstr "Yay nuk është i instaluar."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Jeni gati të ekzekutoni komandat e mëposhtme me të drejta root:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Jeni gati të ekzekutoni komandat e mëposhtme me të drejta root:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nJeni i sigurt që doni të vazhdoni?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Jeni i sigurt që doni të vazhdoni?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "Komanda pkexec nuk u gjet. Sigurohuni që polkit të jetë i instaluar."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
-msgstr "xfce4-terminal nuk është i instaluar. Ju lutemi instaloni xfce4-terminal."
+msgstr ""
+"xfce4-terminal nuk është i instaluar. Ju lutemi instaloni xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Ndodhi një gabim i papritur:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Bluetooth është aktualisht i çaktivizuar. Ta aktivizoj?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth është aktualisht i aktivizuar. Ta çaktivizoj?"
+
+msgid "Bug Report"
+msgstr "Raport Gabimi"
+
+msgid "Check & Fix Packages"
+msgstr "Kontrollo dhe Rregullo Paketat"
+
+msgid "Check Packages"
+msgstr "Kontrollo Paketat"
+
+msgid "Could not verify current system language:\n"
+msgstr "Nuk u verifikua dot gjuha aktuale e sistemit:\n"
+
+msgid "Critique Type:"
+msgstr "Lloji i Kritikës:"
+
+msgid "Distribution Critique"
+msgstr "Kritikë për Shpërndarjen"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Empty feedback"
+msgstr "Koment i zbrazët"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Aktivizo / Çaktivizo Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "Zbatimi i gjuhës së sistemit dështoi:\n"
+
+msgid "Feature Request"
+msgstr "Kërkesë për Veçori"
+
+msgid "Feedback"
+msgstr "Komente"
+
+msgid "Fix update and install problems"
+msgstr "Rregullo problemet e përditësimit dhe instalimit"
+
+msgid "Fix your boot in live ISO"
+msgstr "Rregulloni nisjen tuaj nga ISO live"
+
+msgid "General Critique"
+msgstr "Kritikë e Përgjithshme"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Shëndeti i harduerit dhe kontrolli i sistemit."
+
+msgid "Helwan System Diagnostics"
+msgstr "Diagnostikimi i Sistemit Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "Instalo Helwan Linux"
+
+msgid "Install Linux"
+msgstr "Instalo Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "Po instalohet kerneli i Linux"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Po instalohet kerneli i Linux Zen"
+
+msgid "Launch Manager"
+msgstr "Hap Menaxherin"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Menaxho afinitetin e CPU-së, I/O dhe rrjetin."
+
+msgid "No Change Needed"
+msgstr "Nuk Nevojitet Ndryshim"
+
+msgid "Partition Manager (GParted)"
+msgstr "Menaxheri i Ndarjeve (GParted)"
+
+msgid "Performance Issue"
+msgstr "Problem me Performancën"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Gjurmuesi i Performancës (Rregullues i Nisjes)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Gjurmuesi i Performancës (Rregullues i Rrjetit)"
+
+msgid "Please select a valid system language."
+msgstr "Ju lutem zgjidhni një gjuhë të vlefshme të sistemit."
+
+msgid "Please write something first."
+msgstr "Ju lutem shkruani diçka fillimisht."
+
+msgid "Process Manager (GUI)"
+msgstr "Menaxheri i Proceseve (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Rregullime të Shpejta"
+
+msgid "Rebuild Initramfs"
+msgstr "Rindërto Initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Rindërto Initramfs të LTS"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Mjetet e kërkuara të sistemit nuk u gjetën. Sigurohuni që 'pkexec', 'sed' "
+"dhe 'locale-gen' janë instaluar."
+
+msgid "Restart Network"
+msgstr "Rinis Rrjetin"
+
+msgid "Run Momo"
+msgstr "Ekzekuto Momo"
+
+msgid "Send Options"
+msgstr "Opsionet e Dërgimit"
+
+msgid "Submit Feedback"
+msgstr "Dërgo Komentet"
+
+msgid "Suggestions / Comments"
+msgstr "Sugjerime / Komente"
+
+msgid "System Doctor (Momo)"
+msgstr "Mjeku i Sistemit (Momo)"
+
+msgid "System Services"
+msgstr "Shërbimet e Sistemit"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"Gjuha e sistemit u ndryshua me sukses. Ju lutem rinisni sistemin për të "
+"zbatuar ndryshimet."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Na tregoni mendimin tuaj për sistemin, performancën ose çdo problem që keni "
+"hasur......"
+
+msgid "Thank you"
+msgstr "Faleminderit"
+
+msgid "The selected language is already active."
+msgstr "Gjuha e zgjedhur është tashmë aktive."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr ""
+"Kjo do të kontrollojë të gjitha paketat e instaluara për probleme "
+"integriteti."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Kjo do të rindërtojë initramfs posaçërisht për kernelin LTS."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Kjo do të rigjenerojë konfigurimin e GRUB."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Kjo do të rinisë NetworkManager. Lidhja juaj mund të ndërpritet "
+"shkurtimisht."
+
+msgid "Trace"
+msgstr "Gjurmim"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Nuk u përcaktua dot gjendja e shërbimit Bluetooth."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Përditëso Ngarkuesin e Nisjes (GRUB)"
+
+msgid "Update GRUB"
+msgstr "Përditëso GRUB"
+
+msgid "Warning"
+msgstr "Paralajmërim"
+
+msgid "Your critique has been sent!"
+msgstr "Kritika juaj u dërgua!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

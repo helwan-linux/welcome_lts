@@ -7,10 +7,10 @@ import subprocess
 from PyQt5.QtWidgets import (
 	QApplication, QWidget, QVBoxLayout, QLabel, QPushButton, QCheckBox,
 	QComboBox, QProgressBar, QDialog, QHBoxLayout, QMessageBox, QInputDialog,
-	QLineEdit, QGroupBox, QGridLayout, QScrollArea, QTabWidget, QSpacerItem, QSizePolicy
+	QLineEdit, QGroupBox, QGridLayout, QScrollArea, QTabWidget, QSpacerItem, QSizePolicy, QTextEdit
 )
 from PyQt5.QtCore import Qt, QTimer, QSettings
-from PyQt5.QtGui import QPixmap
+from PyQt5.QtGui import QPixmap, QIcon
 import gettext
 import platform
 import psutil
@@ -20,19 +20,50 @@ from services_tab import create_services_tab
 from feedback_tab import create_feedback_tab
 from helwan_tools import helwan_tools
 
+from system_utils import is_live_system, run_on_live_only
+
+
+@run_on_live_only
+def start_welcome_app():
+    app = WelcomeApp()
+    app.show()
+
+# (تم حذف الاستدعاء المبكر لـ start_welcome_app() لأنه كان بيسبب NameError على الـ Live ISO)
+
+
 # === إعداد الترجمة ===
+APP_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# أماكن البحث عن ملفات الترجمة (base.mo): مجلد التطبيق الأول ثم مجلد النظام
+LOCALE_DIRS = [
+	os.path.join(APP_DIR, 'locales'),
+	'/usr/share/locale',
+]
+
+
 def load_translation(language_code):
-	locale_path = '/usr/share/locale'
-	try:
-		translation = gettext.translation('base', localedir=locale_path, languages=[language_code])
-		translation.install()
-		return translation.gettext
-	except FileNotFoundError:
-		return lambda s: s
+	for locale_path in LOCALE_DIRS:
+		try:
+			translation = gettext.translation('base', localedir=locale_path, languages=[language_code])
+			return translation.gettext
+		except (FileNotFoundError, OSError):
+			continue
+	return lambda s: s
 
 
-DEFAULT_LANGUAGE_CODE = 'en'
-_ = load_translation(DEFAULT_LANGUAGE_CODE)
+DEFAULT_LANGUAGE_CODE = 'en_US.UTF-8'
+
+# دالة الترجمة الحالية. بتتغير لما المستخدم يغير اللغة.
+_current_gettext = load_translation(DEFAULT_LANGUAGE_CODE)
+
+
+def _(message):
+	"""
+	دالة الترجمة الموحدة. بتنادي على الترجمة الحالية في كل مرة،
+	فأي ملف (زي التبويبات) بياخدها كـ _ هيتجاوب مع تغيير اللغة.
+	"""
+	return _current_gettext(message)
+
 
 # قائمة بلغات النظام المدعومة مع الأسماء المقابلة
 SYSTEM_LANGUAGES = languages = {	
@@ -130,6 +161,10 @@ APP_LANGUAGES = languages = {
 }
 
 
+# اللغات اللي بتتكتب من اليمين لليسار
+RTL_LANGUAGES = {'ar_EG.UTF-8', 'he_IL.UTF-8', 'fa_IR.UTF-8', 'ur_PK.UTF-8'}
+
+
 class WelcomeApp(QWidget):
 
 	def __init__(self):
@@ -187,8 +222,12 @@ class WelcomeApp(QWidget):
 		if self.app_lang_combobox:
 			saved_language_index = self.settings.value("language_index", 0, type=int)
 			# لا تقم بتعديل index هنا
-			self.app_lang_combobox.setCurrentIndex(saved_language_index)
-			self.change_language(self.app_lang_combobox.currentText())
+			self._loading_settings = True
+			try:
+				self.app_lang_combobox.setCurrentIndex(saved_language_index)
+				self.change_language(self.app_lang_combobox.currentText())
+			finally:
+				self._loading_settings = False
 
 		# استرجاع السمة المحفوظة وتطبيقها
 		if self.theme_combobox:
@@ -332,25 +371,53 @@ class WelcomeApp(QWidget):
 			print(f"Warning: Logo not found at {logo_path}")
 			return None
 
+	def dynamic_tab_builders(self):
+		"""التبويبات المبنية في ملفات خارجية: (العنوان المترجم، دالة البناء) بالترتيب."""
+		return [
+			(_("System Services"), lambda: create_services_tab(self, self.run_terminal_cmd, _)),
+			(_("Trace"), lambda: helwan_tools(self, _)),
+			(_("Feedback"), lambda: create_feedback_tab(self, _)),
+		]
+
+	def rebuild_dynamic_tabs(self):
+		"""إعادة بناء التبويبات الخارجية بعد تغيير اللغة عشان نصوصها تتترجم."""
+		current = self.tabs.currentIndex()
+		for index, (title, builder) in enumerate(self.dynamic_tab_builders(), start=2):
+			if index >= self.tabs.count():
+				break
+			old_widget = self.tabs.widget(index)
+			# نحافظ على النص اللي المستخدم كتبه في تبويب الآراء
+			saved_text = ""
+			if old_widget is not None:
+				text_edit = old_widget.findChild(QTextEdit)
+				if text_edit is not None:
+					saved_text = text_edit.toPlainText()
+			self.tabs.removeTab(index)
+			if old_widget is not None:
+				old_widget.deleteLater()
+			new_widget = builder()
+			if saved_text:
+				new_text_edit = new_widget.findChild(QTextEdit)
+				if new_text_edit is not None:
+					new_text_edit.setPlainText(saved_text)
+			self.tabs.insertTab(index, new_widget, title)
+		self.tabs.setCurrentIndex(current)
+
 	def init_ui(self):
 		main_layout = QVBoxLayout(self)
 
 		# التبويبات الرئيسية
 		self.tabs.addTab(self.create_main_tab(), _("Welcome"))
 		self.tabs.addTab(self.create_cleaner_tab(), _("System Cleaner"))
-		# تبويب Services / Quick Fixes
-		self.tabs.addTab(create_services_tab(self, self.run_terminal_cmd, _), _("System Services"))
+		# التبويبات اللي بتتبني في ملفات تانية (Services / Trace / Feedback)
+		# بنبنيها من خلال builders عشان نقدر نعيد بناءها لما اللغة تتغير
+		for index, (title, builder) in enumerate(self.dynamic_tab_builders(), start=2):
+			self.tabs.addTab(builder(), title)
 		# ممكن لاحقًا: Sync Cleaner
 		# self.tabs.addTab(self.create_sync_cleaner_tab(), _("Sync Cleaner"))
 
 		main_layout.addWidget(self.tabs)
 		self.setLayout(main_layout)
-		
-		self.tabs.addTab(helwan_tools(self, _), _("Trace"))
-		
-		
-		self.tabs.addTab(create_feedback_tab(self, _), _("Feedback"))
-		
 
 		# إعدادات نافذة
 		self.setWindowTitle(_("Welcome to Helwan Linux"))
@@ -385,7 +452,7 @@ class WelcomeApp(QWidget):
 			logo_label.setAlignment(Qt.AlignCenter)
 			main_tab_layout.addWidget(logo_label)
 
-		self.greeting = QLabel()
+		self.greeting = QLabel(_("Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"))
 		self.greeting.setAlignment(Qt.AlignCenter)
 		self.greeting.setStyleSheet("font-size: 15px; margin-top: 10px; margin-bottom: 15px; color: #e0e0e0;")
 		main_tab_layout.addWidget(self.greeting)
@@ -396,6 +463,7 @@ class WelcomeApp(QWidget):
 
 		# System Updates Group
 		update_group = QGroupBox(_("System Updates"))
+		self.update_group = update_group
 		update_layout = QVBoxLayout()
 		update_layout_buttons = QHBoxLayout()
 		self.pacman_btn_bottom = self.create_button(_("Update System (Pacman)"),
@@ -417,6 +485,30 @@ class WelcomeApp(QWidget):
 
 		update_group.setLayout(update_layout)
 		controls.addWidget(update_group)
+		
+		if is_live_system():
+
+			live_layout = QHBoxLayout()
+
+			# زر تثبيت Helwan Linux
+			self.calamares_btn = calamares_btn = self.create_button(
+				_("Install Helwan Linux"),  # قابل للترجمة
+				lambda: subprocess.Popen(["calamares"])
+			)
+
+			# زر إدارة الأقراص GParted
+			self.gparted_btn = gparted_btn = self.create_button(
+				_("Partition Manager (GParted)"),  # قابل للترجمة
+				lambda: subprocess.Popen(["gparted"])
+			)
+
+			# إضافة الأزرار إلى التخطيط
+			live_layout.addWidget(calamares_btn)
+			live_layout.addWidget(gparted_btn)
+
+			# إضافة التخطيط للواجهة
+			controls.addLayout(live_layout)
+    
 
 		# Theme Selection
 		theme_layout = QHBoxLayout()
@@ -628,7 +720,7 @@ class WelcomeApp(QWidget):
 				if self.logo:
 					logo_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "logo.png")
 					self.setWindowIcon(QIcon(logo_path))
-					f.write(f"Icon={os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sources', logo_base_name)}\n")
+					f.write(f"Icon={logo_path}\n")
 		else:
 			if os.path.exists(startup_file_path):
 				os.remove(startup_file_path)
@@ -640,17 +732,19 @@ class WelcomeApp(QWidget):
 				if code == getattr(self, 'language_code', None):
 					return  # نفس اللغة الحالية، لا داعي للتغيير أو عرض الرسالة
 
-				new_gettext = load_translation(code)
-				global _
-				_ = new_gettext
+				global _current_gettext
+				_current_gettext = load_translation(code)
 				self.language_code = code
+				QApplication.setLayoutDirection(Qt.RightToLeft if code in RTL_LANGUAGES else Qt.LeftToRight)
 				self.retranslate_ui()
+				self.rebuild_dynamic_tabs()
 				self.settings.setValue("language_index", self.app_lang_combobox.currentIndex())
 				self.settings.sync()
 				
-				# عرض الرسالة مرة واحدة فقط بعد تغيير فعلي
-				QMessageBox.information(self, _("Language Changed"),
-										_("Application language has been changed. Some changes may require an application restart."))
+				# عرض الرسالة مرة واحدة فقط بعد تغيير فعلي (مش وقت تحميل الإعدادات عند التشغيل)
+				if not getattr(self, '_loading_settings', False):
+					QMessageBox.information(self, _("Language Changed"),
+											_("Application language has been changed. Some changes may require an application restart."))
 				return
 		print(f"Warning: Language code not found for {language_name}")
 
@@ -766,17 +860,19 @@ class WelcomeApp(QWidget):
 	def open_url(self, url):
 		webbrowser.open(url)
 
-	def run_terminal_cmd(self, command, title=_("Running Command")):
+	def run_terminal_cmd(self, command, title=None):
+		if title is None:
+			title = _("Running Command")
 		try:
 			subprocess.Popen([
-				"xfce4-terminal",
+				"helwan-terminal",
 				"--hold",
 				"--title", title,
 				"--command",
 				f"bash -ic '{command}; echo; echo Press Enter to exit...; read'"
 			])
 		except FileNotFoundError:
-			QMessageBox.critical(self, _("Error"), _("xfce4-terminal is not installed. Please install xfce4-terminal."))
+			QMessageBox.critical(self, _("Error"), _("helwan-terminal is not installed. Please install helwan-terminal."))
 
 
 
@@ -839,8 +935,17 @@ class WelcomeApp(QWidget):
 		self.setWindowTitle(_("Welcome to Helwan Linux"))
 		self.tabs.setTabText(0, _("Welcome"))
 		self.tabs.setTabText(1, _("System Cleaner"))
-		# if self.tabs.count() > 2:
-		#     self.tabs.setTabText(2, _("Sync Cleaner")) # لو ضفنا تبويب منظف المزامنة
+		# عناوين التبويبات الخارجية (Services / Trace / Feedback)
+		for index, (title, _builder) in enumerate(self.dynamic_tab_builders(), start=2):
+			if index < self.tabs.count():
+				self.tabs.setTabText(index, title)
+		update_group = getattr(self, 'update_group', None)
+		if update_group:
+			update_group.setTitle(_("System Updates"))
+		if getattr(self, 'calamares_btn', None):
+			self.calamares_btn.setText(_("Install Helwan Linux"))
+		if getattr(self, 'gparted_btn', None):
+			self.gparted_btn.setText(_("Partition Manager (GParted)"))
 		if self.app_lang_label:
 			self.app_lang_label.setText(_("Application Language:"))
 		if self.startup_check:
@@ -854,7 +959,7 @@ class WelcomeApp(QWidget):
 			else:
 				self.yay_btn_bottom.setToolTip("")
 		if self.install_linux_btn:
-			self.install_linux_btn.setText(_("Install Linux "))
+			self.install_linux_btn.setText(_("Install Linux"))
 		if self.install_zen_btn:
 			self.install_zen_btn.setText(_("Install Linux Zen"))
 		if self.sys_lang_label:

@@ -83,7 +83,7 @@ def helwan_tools(parent, _):
     # --- 3. Hel-bootfix ---
     trace_group = QGroupBox(_("Performance Tracer (Boot Fixer)"))
     t_layout = QVBoxLayout()
-    t_layout.addWidget(QLabel(_("Fix you boot in live ISO")))
+    t_layout.addWidget(QLabel(_("Fix your boot in live ISO")))
     t_btn = QPushButton(_("hel-bootfix"))
     t_btn.clicked.connect(lambda: parent.run_terminal_cmd("hel-bootfix"))
     t_layout.addWidget(t_btn)
@@ -94,7 +94,7 @@ def helwan_tools(parent, _):
 	 # --- 4. hel-netfix ---
     trace_group = QGroupBox(_("Performance Tracer (Net Fixer)"))
     t_layout = QVBoxLayout()
-    t_layout.addWidget(QLabel(_("fix the update and install probleames")))
+    t_layout.addWidget(QLabel(_("Fix update and install problems")))
     t_btn = QPushButton(_("hel-netfix"))
     t_btn.clicked.connect(lambda: parent.run_terminal_cmd("hel-netfix"))
     t_layout.addWidget(t_btn)

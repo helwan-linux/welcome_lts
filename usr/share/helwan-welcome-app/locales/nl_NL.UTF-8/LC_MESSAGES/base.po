@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Toepassingstaal:"
 msgid "Application Theme:"
 msgstr "Toepassingsthema:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "De toepassings taal is gewijzigd. Sommige wijzigingen kunnen een herstart van de toepassing vereisen."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"De toepassings taal is gewijzigd. Sommige wijzigingen kunnen een herstart "
+"van de toepassing vereisen."
 
 msgid "Apply System Language"
 msgstr "Systeemtaal toepassen"
@@ -26,8 +31,12 @@ msgstr "Beschikbare schijfruimte:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Oude pakketten opschonen (laat de laatste 2 versies staan)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Volledige Pacman-cache opschonen - Waarschuwing! Dit verwijdert alle gedownloade pakketten."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Volledige Pacman-cache opschonen - Waarschuwing! Dit verwijdert alle "
+"gedownloade pakketten."
 
 msgid "Cleanup Done"
 msgstr "Opschoning voltooid"
@@ -86,8 +95,12 @@ msgstr "Processor:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Verwijder verweesde pakketten - pakketten die niet meer nodig zijn door geïnstalleerde pakketten."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Verwijder verweesde pakketten - pakketten die niet meer nodig zijn door "
+"geïnstalleerde pakketten."
 
 msgid "Remove Sync Folders"
 msgstr "Synchronisatiemap verwijderen"
@@ -137,11 +150,19 @@ msgstr "Systeemtaal:"
 msgid "System Updates"
 msgstr "Systeemupdates"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Systeemtaal succesvol toegepast. Mogelijk moet u uw systeem opnieuw opstarten om de wijzigingen volledig door te voeren."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Systeemtaal succesvol toegepast. Mogelijk moet u uw systeem opnieuw "
+"opstarten om de wijzigingen volledig door te voeren."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Voor het verwijderen van de synchronisatiemap zijn beheerdersrechten vereist. Mogelijk wordt om uw wachtwoord gevraagd."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Voor het verwijderen van de synchronisatiemap zijn beheerdersrechten "
+"vereist. Mogelijk wordt om uw wachtwoord gevraagd."
 
 msgid "Update System (Pacman)"
 msgstr "Systeem bijwerken (Pacman)"
@@ -155,20 +176,241 @@ msgstr "Welkom"
 msgid "Welcome to Helwan Linux"
 msgstr "Welkom bij Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Welkom in de wereld van Helwan Linux! ❤️\nWij helpen u uw dromen te bouwen op het sterkste fundament!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Welkom in de wereld van Helwan Linux! ❤️\n"
+"Wij helpen u uw dromen te bouwen op het sterkste fundament!"
 
 msgid "Yay is not installed."
 msgstr "Yay is niet geïnstalleerd."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "U staat op het punt de volgende opdrachten met rootrechten uit te voeren:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"U staat op het punt de volgende opdrachten met rootrechten uit te voeren:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nWeet u zeker dat u wilt doorgaan?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Weet u zeker dat u wilt doorgaan?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "Pkexec-commando niet gevonden. Zorg dat polkit is geïnstalleerd."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
-msgstr "Xfce4-terminal is niet geïnstalleerd. Installeer xfce4-terminal alstublieft."
+msgstr ""
+"Xfce4-terminal is niet geïnstalleerd. Installeer xfce4-terminal alstublieft."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Er is een onverwachte fout opgetreden:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Bluetooth is momenteel uitgeschakeld. Wilt u het inschakelen?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth is momenteel ingeschakeld. Wilt u het uitschakelen?"
+
+msgid "Bug Report"
+msgstr "Bugrapport"
+
+msgid "Check & Fix Packages"
+msgstr "Pakketten controleren en herstellen"
+
+msgid "Check Packages"
+msgstr "Pakketten controleren"
+
+msgid "Could not verify current system language:\n"
+msgstr "Kan de huidige systeemtaal niet verifiëren:\n"
+
+msgid "Critique Type:"
+msgstr "Type kritiek:"
+
+msgid "Distribution Critique"
+msgstr "Kritiek op de distributie"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Empty feedback"
+msgstr "Lege feedback"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Bluetooth in- / uitschakelen"
+
+msgid "Failed to apply system language:\n"
+msgstr "Het toepassen van de systeemtaal is mislukt:\n"
+
+msgid "Feature Request"
+msgstr "Functieverzoek"
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "Fix update and install problems"
+msgstr "Problemen met updaten en installeren oplossen"
+
+msgid "Fix your boot in live ISO"
+msgstr "Repareer uw opstart vanaf de live-ISO"
+
+msgid "General Critique"
+msgstr "Algemene kritiek"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Hardwarestatus en systeemcontrole."
+
+msgid "Helwan System Diagnostics"
+msgstr "Helwan-systeemdiagnose"
+
+msgid "Install Helwan Linux"
+msgstr "Helwan Linux installeren"
+
+msgid "Install Linux"
+msgstr "Linux installeren"
+
+msgid "Installing Linux Kernel"
+msgstr "Linux-kernel wordt geïnstalleerd"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Linux Zen-kernel wordt geïnstalleerd"
+
+msgid "Launch Manager"
+msgstr "Beheer starten"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Beheer CPU-affiniteit, I/O en netwerk."
+
+msgid "No Change Needed"
+msgstr "Geen wijziging nodig"
+
+msgid "Partition Manager (GParted)"
+msgstr "Partitiebeheer (GParted)"
+
+msgid "Performance Issue"
+msgstr "Prestatieprobleem"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Prestatietracer (opstartreparatie)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Prestatietracer (netwerkreparatie)"
+
+msgid "Please select a valid system language."
+msgstr "Selecteer een geldige systeemtaal."
+
+msgid "Please write something first."
+msgstr "Schrijf eerst iets."
+
+msgid "Process Manager (GUI)"
+msgstr "Procesbeheer (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Snelle oplossingen"
+
+msgid "Rebuild Initramfs"
+msgstr "Initramfs opnieuw opbouwen"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "LTS-initramfs opnieuw opbouwen"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Vereiste systeemhulpprogramma's zijn niet gevonden. Controleer of 'pkexec', "
+"'sed' en 'locale-gen' zijn geïnstalleerd."
+
+msgid "Restart Network"
+msgstr "Netwerk opnieuw starten"
+
+msgid "Run Momo"
+msgstr "Momo uitvoeren"
+
+msgid "Send Options"
+msgstr "Verzendopties"
+
+msgid "Submit Feedback"
+msgstr "Feedback verzenden"
+
+msgid "Suggestions / Comments"
+msgstr "Suggesties / opmerkingen"
+
+msgid "System Doctor (Momo)"
+msgstr "Systeemarts (Momo)"
+
+msgid "System Services"
+msgstr "Systeemdiensten"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"De systeemtaal is gewijzigd. Start uw systeem opnieuw op om de wijzigingen "
+"toe te passen."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Vertel ons uw mening over het systeem, de prestaties of problemen die u bent"
+" tegengekomen......"
+
+msgid "Thank you"
+msgstr "Bedankt"
+
+msgid "The selected language is already active."
+msgstr "De geselecteerde taal is al actief."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr ""
+"Hiermee worden alle geïnstalleerde pakketten gecontroleerd op "
+"integriteitsproblemen."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr ""
+"Hiermee wordt initramfs specifiek voor de LTS-kernel opnieuw opgebouwd."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Hiermee wordt de GRUB-configuratie opnieuw gegenereerd."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Hiermee wordt NetworkManager opnieuw gestart. Uw verbinding kan kort "
+"wegvallen."
+
+msgid "Trace"
+msgstr "Trace"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "De status van de Bluetooth-service kan niet worden bepaald."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Bootloader bijwerken (GRUB)"
+
+msgid "Update GRUB"
+msgstr "GRUB bijwerken"
+
+msgid "Warning"
+msgstr "Waarschuwing"
+
+msgid "Your critique has been sent!"
+msgstr "Uw kritiek is verzonden!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

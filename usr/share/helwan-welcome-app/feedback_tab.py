@@ -20,12 +20,9 @@ def create_feedback_tab(parent, _):
     
     # القائمة الجديدة التي تحتوي على أنواع النقد بدلاً من النجوم
     type_combo = QComboBox()
-    type_combo.addItems([
-        "General Critique",
-        "Feature Request",
-        "Performance Issue",
-        "Bug Report"
-    ])
+    # النص المعروض مترجم، لكن القيمة الأصلية (userData) بتفضل إنجليزي عشان عنوان الإرسال
+    for label in ("General Critique", "Feature Request", "Performance Issue", "Bug Report"):
+        type_combo.addItem(_(label), label)
     
     critique_layout.addWidget(QLabel(_("Critique Type:")))
     critique_layout.addWidget(type_combo)
@@ -53,7 +50,7 @@ def create_feedback_tab(parent, _):
 
     # الدالة التي تنفذ عملية الإرسال الفعلي
     def submit_feedback():
-        feedback_type = type_combo.currentText()
+        feedback_type = type_combo.currentData() or type_combo.currentText()
         comments = comments_text.toPlainText().strip()
 
         if not comments:

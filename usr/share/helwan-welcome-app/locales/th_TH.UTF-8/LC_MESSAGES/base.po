@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "ภาษาของแอปพลิเคชัน:"
 msgid "Application Theme:"
 msgstr "ธีมของแอปพลิเคชัน:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "เปลี่ยนภาษาของแอปพลิเคชันเรียบร้อยแล้ว การเปลี่ยนแปลงบางอย่างอาจต้องรีสตาร์ทแอปพลิเคชัน"
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"เปลี่ยนภาษาของแอปพลิเคชันเรียบร้อยแล้ว "
+"การเปลี่ยนแปลงบางอย่างอาจต้องรีสตาร์ทแอปพลิเคชัน"
 
 msgid "Apply System Language"
 msgstr "ตั้งค่าภาษาของระบบ"
@@ -26,8 +31,11 @@ msgstr "พื้นที่ว่างบนดิสก์:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "ลบแพ็กเกจเก่า (เก็บไว้ 2 เวอร์ชันล่าสุด)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "ล้างแคช Pacman ทั้งหมด - ระวัง! การกระทำนี้จะลบแพ็กเกจที่ดาวน์โหลดทั้งหมด"
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"ล้างแคช Pacman ทั้งหมด - ระวัง! การกระทำนี้จะลบแพ็กเกจที่ดาวน์โหลดทั้งหมด"
 
 msgid "Cleanup Done"
 msgstr "ทำความสะอาดเสร็จสิ้น"
@@ -86,7 +94,9 @@ msgstr "โปรเซสเซอร์:"
 msgid "RAM:"
 msgstr "หน่วยความจำ (RAM):"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
 msgstr "ลบแพ็กเกจกำพร้า – แพ็กเกจที่ไม่มีโปรแกรมใดใช้งานแล้ว"
 
 msgid "Remove Sync Folders"
@@ -137,11 +147,18 @@ msgstr "ภาษาของระบบ:"
 msgid "System Updates"
 msgstr "อัปเดตระบบ"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "ตั้งค่าภาษาของระบบเรียบร้อยแล้ว อาจจำเป็นต้องรีสตาร์ทเครื่องเพื่อให้การเปลี่ยนแปลงมีผลเต็มที่"
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"ตั้งค่าภาษาของระบบเรียบร้อยแล้ว "
+"อาจจำเป็นต้องรีสตาร์ทเครื่องเพื่อให้การเปลี่ยนแปลงมีผลเต็มที่"
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "การกระทำนี้ต้องใช้สิทธิ์ผู้ดูแลระบบในการลบโฟลเดอร์ซิงค์ อาจถูกถามรหัสผ่าน"
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"การกระทำนี้ต้องใช้สิทธิ์ผู้ดูแลระบบในการลบโฟลเดอร์ซิงค์ อาจถูกถามรหัสผ่าน"
 
 msgid "Update System (Pacman)"
 msgstr "อัปเดตระบบ (Pacman)"
@@ -155,20 +172,232 @@ msgstr "ยินดีต้อนรับ"
 msgid "Welcome to Helwan Linux"
 msgstr "ยินดีต้อนรับสู่ Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "ยินดีต้อนรับสู่โลกของ Helwan Linux! ❤️\nเราพร้อมช่วยคุณสร้างฝันบนรากฐานที่มั่นคงที่สุด!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"ยินดีต้อนรับสู่โลกของ Helwan Linux! ❤️\n"
+"เราพร้อมช่วยคุณสร้างฝันบนรากฐานที่มั่นคงที่สุด!"
 
 msgid "Yay is not installed."
 msgstr "ยังไม่ได้ติดตั้ง Yay"
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "คุณกำลังจะเรียกใช้คำสั่งต่อไปนี้ด้วยสิทธิ์ root:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"คุณกำลังจะเรียกใช้คำสั่งต่อไปนี้ด้วยสิทธิ์ root:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nคุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อ?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"คุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อ?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "ไม่พบคำสั่ง pkexec โปรดตรวจสอบให้แน่ใจว่าได้ติดตั้ง polkit แล้ว"
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
 msgstr "ไม่ได้ติดตั้ง xfce4-terminal กรุณาติดตั้ง xfce4-terminal"
+
+msgid "An unexpected error occurred:\n"
+msgstr "เกิดข้อผิดพลาดที่ไม่คาดคิด:\n"
+
+msgid "Bluetooth"
+msgstr "บลูทูธ"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "ขณะนี้บลูทูธปิดอยู่ ต้องการเปิดหรือไม่?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "ขณะนี้บลูทูธเปิดอยู่ ต้องการปิดหรือไม่?"
+
+msgid "Bug Report"
+msgstr "รายงานข้อบกพร่อง"
+
+msgid "Check & Fix Packages"
+msgstr "ตรวจสอบและซ่อมแซมแพ็กเกจ"
+
+msgid "Check Packages"
+msgstr "ตรวจสอบแพ็กเกจ"
+
+msgid "Could not verify current system language:\n"
+msgstr "ไม่สามารถตรวจสอบภาษาของระบบปัจจุบันได้:\n"
+
+msgid "Critique Type:"
+msgstr "ประเภทการวิจารณ์:"
+
+msgid "Distribution Critique"
+msgstr "วิจารณ์ดิสทริบิวชัน"
+
+msgid "Email"
+msgstr "อีเมล"
+
+msgid "Empty feedback"
+msgstr "ข้อเสนอแนะว่างเปล่า"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "เปิด / ปิดบลูทูธ"
+
+msgid "Failed to apply system language:\n"
+msgstr "ใช้ภาษาของระบบไม่สำเร็จ:\n"
+
+msgid "Feature Request"
+msgstr "คำขอฟีเจอร์"
+
+msgid "Feedback"
+msgstr "ข้อเสนอแนะ"
+
+msgid "Fix update and install problems"
+msgstr "แก้ไขปัญหาการอัปเดตและการติดตั้ง"
+
+msgid "Fix your boot in live ISO"
+msgstr "แก้ไขการบูตของคุณจาก Live ISO"
+
+msgid "General Critique"
+msgstr "การวิจารณ์ทั่วไป"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "สุขภาพฮาร์ดแวร์และการตรวจสอบระบบ"
+
+msgid "Helwan System Diagnostics"
+msgstr "การวินิจฉัยระบบ Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "ติดตั้ง Helwan Linux"
+
+msgid "Install Linux"
+msgstr "ติดตั้ง Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "กำลังติดตั้งเคอร์เนล Linux"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "กำลังติดตั้งเคอร์เนล Linux Zen"
+
+msgid "Launch Manager"
+msgstr "เปิดตัวจัดการ"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "จัดการ CPU affinity, I/O และเครือข่าย"
+
+msgid "No Change Needed"
+msgstr "ไม่จำเป็นต้องเปลี่ยนแปลง"
+
+msgid "Partition Manager (GParted)"
+msgstr "ตัวจัดการพาร์ติชัน (GParted)"
+
+msgid "Performance Issue"
+msgstr "ปัญหาด้านประสิทธิภาพ"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "ตัวติดตามประสิทธิภาพ (ตัวแก้ไขการบูต)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "ตัวติดตามประสิทธิภาพ (ตัวแก้ไขเครือข่าย)"
+
+msgid "Please select a valid system language."
+msgstr "โปรดเลือกภาษาของระบบที่ถูกต้อง"
+
+msgid "Please write something first."
+msgstr "โปรดเขียนบางอย่างก่อน"
+
+msgid "Process Manager (GUI)"
+msgstr "ตัวจัดการโพรเซส (GUI)"
+
+msgid "Quick Fixes"
+msgstr "การแก้ไขด่วน"
+
+msgid "Rebuild Initramfs"
+msgstr "สร้าง Initramfs ใหม่"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "สร้าง Initramfs ของ LTS ใหม่"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"ไม่พบเครื่องมือระบบที่จำเป็น โปรดตรวจสอบว่าได้ติดตั้ง 'pkexec', 'sed' และ "
+"'locale-gen' แล้ว"
+
+msgid "Restart Network"
+msgstr "รีสตาร์ทเครือข่าย"
+
+msgid "Run Momo"
+msgstr "เรียกใช้ Momo"
+
+msgid "Send Options"
+msgstr "ตัวเลือกการส่ง"
+
+msgid "Submit Feedback"
+msgstr "ส่งข้อเสนอแนะ"
+
+msgid "Suggestions / Comments"
+msgstr "ข้อเสนอแนะ / ความคิดเห็น"
+
+msgid "System Doctor (Momo)"
+msgstr "หมอระบบ (Momo)"
+
+msgid "System Services"
+msgstr "บริการระบบ"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr "เปลี่ยนภาษาของระบบสำเร็จแล้ว โปรดรีสตาร์ทระบบเพื่อใช้การเปลี่ยนแปลง"
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr "บอกความคิดเห็นของคุณเกี่ยวกับระบบ ประสิทธิภาพ หรือปัญหาที่คุณพบ......"
+
+msgid "Thank you"
+msgstr "ขอบคุณ"
+
+msgid "The selected language is already active."
+msgstr "ภาษาที่เลือกกำลังใช้งานอยู่แล้ว"
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "การดำเนินการนี้จะตรวจสอบความสมบูรณ์ของแพ็กเกจที่ติดตั้งทั้งหมด"
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "การดำเนินการนี้จะสร้าง initramfs ใหม่โดยเฉพาะสำหรับเคอร์เนล LTS"
+
+msgid "This will regenerate GRUB configuration."
+msgstr "การดำเนินการนี้จะสร้างการกำหนดค่า GRUB ใหม่"
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"การดำเนินการนี้จะรีสตาร์ท NetworkManager การเชื่อมต่อของคุณอาจหลุดชั่วคราว"
+
+msgid "Trace"
+msgstr "การติดตาม"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "ไม่สามารถตรวจสอบสถานะของบริการบลูทูธได้"
+
+msgid "Update Bootloader (GRUB)"
+msgstr "อัปเดตบูตโหลดเดอร์ (GRUB)"
+
+msgid "Update GRUB"
+msgstr "อัปเดต GRUB"
+
+msgid "Warning"
+msgstr "คำเตือน"
+
+msgid "Your critique has been sent!"
+msgstr "ส่งคำวิจารณ์ของคุณแล้ว!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

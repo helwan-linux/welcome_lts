@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Език на приложението:"
 msgid "Application Theme:"
 msgstr "Тема на приложението:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Езикът на приложението е променен. Някои промени може да изискват рестартиране на приложението."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Езикът на приложението е променен. Някои промени може да изискват "
+"рестартиране на приложението."
 
 msgid "Apply System Language"
 msgstr "Приложи системния език"
@@ -26,8 +31,12 @@ msgstr "Свободно дисково пространство:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Почисти стари пакети (Запази последните 2 версии)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Почисти кеша на Pacman (пълен) - Внимание! Това ще премахне всички изтеглени пакети."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Почисти кеша на Pacman (пълен) - Внимание! Това ще премахне всички изтеглени"
+" пакети."
 
 msgid "Cleanup Done"
 msgstr "Почистването е завършено"
@@ -86,8 +95,12 @@ msgstr "Процесор:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Премахни сирачни пакети - пакети, които вече не са необходими за нито един инсталиран пакет."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Премахни сирачни пакети - пакети, които вече не са необходими за нито един "
+"инсталиран пакет."
 
 msgid "Remove Sync Folders"
 msgstr "Премахни папки за синхронизация"
@@ -137,11 +150,19 @@ msgstr "Системен език:"
 msgid "System Updates"
 msgstr "Системни актуализации"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Системният език беше приложен успешно. Може да се наложи да рестартирате системата, за да влязат промените в сила напълно."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Системният език беше приложен успешно. Може да се наложи да рестартирате "
+"системата, за да влязат промените в сила напълно."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Това действие изисква администраторски права за премахване на папката за синхронизация. Може да бъдете помолени за паролата си."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Това действие изисква администраторски права за премахване на папката за "
+"синхронизация. Може да бъдете помолени за паролата си."
 
 msgid "Update System (Pacman)"
 msgstr "Актуализирай системата (Pacman)"
@@ -155,20 +176,236 @@ msgstr "Добре дошли"
 msgid "Welcome to Helwan Linux"
 msgstr "Добре дошли в Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Добре дошли в света на Helwan Linux! ❤️\nНие сме тук, за да ви помогнем да изградите мечтите си върху най-здравата основа!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Добре дошли в света на Helwan Linux! ❤️\n"
+"Ние сме тук, за да ви помогнем да изградите мечтите си върху най-здравата основа!"
 
 msgid "Yay is not installed."
 msgstr "Yay не е инсталиран."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Ще изпълните следните команди с права на root:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Ще изпълните следните команди с права на root:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nСигурни ли сте, че искате да продължите?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Сигурни ли сте, че искате да продължите?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
 msgstr "Командата pkexec не е намерена. Уверете се, че polkit е инсталиран."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
 msgstr "xfce4-terminal не е инсталиран. Моля, инсталирайте xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Възникна неочаквана грешка:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Bluetooth е изключен в момента. Да се включи ли?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth е включен в момента. Да се изключи ли?"
+
+msgid "Bug Report"
+msgstr "Доклад за грешка"
+
+msgid "Check & Fix Packages"
+msgstr "Проверка и поправка на пакети"
+
+msgid "Check Packages"
+msgstr "Проверка на пакетите"
+
+msgid "Could not verify current system language:\n"
+msgstr "Текущият системен език не можа да бъде проверен:\n"
+
+msgid "Critique Type:"
+msgstr "Тип на оценката:"
+
+msgid "Distribution Critique"
+msgstr "Оценка на дистрибуцията"
+
+msgid "Email"
+msgstr "Имейл"
+
+msgid "Empty feedback"
+msgstr "Празен отзив"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Включване / изключване на Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "Неуспешно прилагане на системния език:\n"
+
+msgid "Feature Request"
+msgstr "Заявка за функция"
+
+msgid "Feedback"
+msgstr "Обратна връзка"
+
+msgid "Fix update and install problems"
+msgstr "Поправка на проблеми с обновяване и инсталиране"
+
+msgid "Fix your boot in live ISO"
+msgstr "Поправете зареждането си от live ISO"
+
+msgid "General Critique"
+msgstr "Обща оценка"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Състояние на хардуера и проверка на системата."
+
+msgid "Helwan System Diagnostics"
+msgstr "Системна диагностика на Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "Инсталиране на Helwan Linux"
+
+msgid "Install Linux"
+msgstr "Инсталиране на Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "Инсталиране на ядрото на Linux"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Инсталиране на ядрото Linux Zen"
+
+msgid "Launch Manager"
+msgstr "Стартиране на мениджъра"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Управление на CPU афинитета, I/O и мрежата."
+
+msgid "No Change Needed"
+msgstr "Не са необходими промени"
+
+msgid "Partition Manager (GParted)"
+msgstr "Мениджър на дялове (GParted)"
+
+msgid "Performance Issue"
+msgstr "Проблем с производителността"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Проследяване на производителността (поправка на зареждането)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Проследяване на производителността (поправка на мрежата)"
+
+msgid "Please select a valid system language."
+msgstr "Моля, изберете валиден системен език."
+
+msgid "Please write something first."
+msgstr "Моля, първо напишете нещо."
+
+msgid "Process Manager (GUI)"
+msgstr "Мениджър на процеси (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Бързи поправки"
+
+msgid "Rebuild Initramfs"
+msgstr "Възстановяване на Initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Възстановяване на LTS Initramfs"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Не са намерени необходимите системни инструменти. Уверете се, че 'pkexec', "
+"'sed' и 'locale-gen' са инсталирани."
+
+msgid "Restart Network"
+msgstr "Рестартиране на мрежата"
+
+msgid "Run Momo"
+msgstr "Стартиране на Momo"
+
+msgid "Send Options"
+msgstr "Опции за изпращане"
+
+msgid "Submit Feedback"
+msgstr "Изпращане на отзив"
+
+msgid "Suggestions / Comments"
+msgstr "Предложения / коментари"
+
+msgid "System Doctor (Momo)"
+msgstr "Системен доктор (Momo)"
+
+msgid "System Services"
+msgstr "Системни услуги"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"Системният език е сменен успешно. Моля, рестартирайте системата, за да се "
+"приложат промените."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Споделете мнението си за системата, производителността или проблеми, с които"
+" сте се сблъскали......"
+
+msgid "Thank you"
+msgstr "Благодарим ви"
+
+msgid "The selected language is already active."
+msgstr "Избраният език вече е активен."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "Това ще провери всички инсталирани пакети за проблеми с целостта."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Това ще възстанови initramfs специално за LTS ядрото."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Това ще генерира отново конфигурацията на GRUB."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Това ще рестартира NetworkManager. Връзката ви може за кратко да прекъсне."
+
+msgid "Trace"
+msgstr "Проследяване"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Състоянието на услугата Bluetooth не може да бъде определено."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Обновяване на зареждача (GRUB)"
+
+msgid "Update GRUB"
+msgstr "Обновяване на GRUB"
+
+msgid "Warning"
+msgstr "Предупреждение"
+
+msgid "Your critique has been sent!"
+msgstr "Вашата оценка беше изпратена!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

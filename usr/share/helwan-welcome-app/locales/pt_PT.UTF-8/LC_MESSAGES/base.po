@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Língua da Aplicação:"
 msgid "Application Theme:"
 msgstr "Tema da Aplicação:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "A língua da aplicação foi alterada. Algumas alterações podem requerer o reinício da aplicação."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"A língua da aplicação foi alterada. Algumas alterações podem requerer o "
+"reinício da aplicação."
 
 msgid "Apply System Language"
 msgstr "Aplicar Língua do Sistema"
@@ -26,8 +31,12 @@ msgstr "Espaço Livre no Disco:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Limpar Pacotes Antigos (Manter as Últimas 2 Versões)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Limpar Cache do Pacman (Completo) - Atenção! Isto irá remover todos os pacotes descarregados."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Limpar Cache do Pacman (Completo) - Atenção! Isto irá remover todos os "
+"pacotes descarregados."
 
 msgid "Cleanup Done"
 msgstr "Limpeza Concluída"
@@ -86,8 +95,12 @@ msgstr "Processador:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Remover Pacotes Órfãos - Pacotes que já não são requeridos por nenhum pacote instalado."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Remover Pacotes Órfãos - Pacotes que já não são requeridos por nenhum pacote"
+" instalado."
 
 msgid "Remove Sync Folders"
 msgstr "Remover Pastas de Sincronização"
@@ -137,11 +150,19 @@ msgstr "Língua do Sistema:"
 msgid "System Updates"
 msgstr "Atualizações do Sistema"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "A língua do sistema foi aplicada com sucesso. Poderá ser necessário reiniciar o sistema para que as alterações tenham efeito completo."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"A língua do sistema foi aplicada com sucesso. Poderá ser necessário "
+"reiniciar o sistema para que as alterações tenham efeito completo."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Esta ação requer privilégios de administrador para remover a pasta de sincronização. Poderá ser pedida a sua palavra-passe."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Esta ação requer privilégios de administrador para remover a pasta de "
+"sincronização. Poderá ser pedida a sua palavra-passe."
 
 msgid "Update System (Pacman)"
 msgstr "Atualizar Sistema (Pacman)"
@@ -155,20 +176,238 @@ msgstr "Bem-vindo"
 msgid "Welcome to Helwan Linux"
 msgstr "Bem-vindo ao Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Bem-vindo ao mundo do Helwan Linux! ❤️\nEstamos aqui para o ajudar a construir os seus sonhos na fundação mais forte!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Bem-vindo ao mundo do Helwan Linux! ❤️\n"
+"Estamos aqui para o ajudar a construir os seus sonhos na fundação mais forte!"
 
 msgid "Yay is not installed."
 msgstr "O Yay não está instalado."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Está prestes a executar os seguintes comandos com privilégios de root:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Está prestes a executar os seguintes comandos com privilégios de root:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nTem a certeza que quer continuar?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Tem a certeza que quer continuar?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
-msgstr "Comando pkexec não encontrado. Certifique-se que o polkit está instalado."
+msgstr ""
+"Comando pkexec não encontrado. Certifique-se que o polkit está instalado."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
-msgstr "O xfce4-terminal não está instalado. Por favor, instale o xfce4-terminal."
+msgstr ""
+"O xfce4-terminal não está instalado. Por favor, instale o xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Ocorreu um erro inesperado:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "O Bluetooth está atualmente desativado. Deseja ativá-lo?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "O Bluetooth está atualmente ativado. Deseja desativá-lo?"
+
+msgid "Bug Report"
+msgstr "Relatório de erro"
+
+msgid "Check & Fix Packages"
+msgstr "Verificar e reparar pacotes"
+
+msgid "Check Packages"
+msgstr "Verificar pacotes"
+
+msgid "Could not verify current system language:\n"
+msgstr "Não foi possível verificar o idioma atual do sistema:\n"
+
+msgid "Critique Type:"
+msgstr "Tipo de crítica:"
+
+msgid "Distribution Critique"
+msgstr "Crítica à distribuição"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Empty feedback"
+msgstr "Comentários vazios"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Ativar / desativar o Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "Falha ao aplicar o idioma do sistema:\n"
+
+msgid "Feature Request"
+msgstr "Pedido de funcionalidade"
+
+msgid "Feedback"
+msgstr "Comentários"
+
+msgid "Fix update and install problems"
+msgstr "Corrija problemas de atualização e instalação"
+
+msgid "Fix your boot in live ISO"
+msgstr "Repare o seu arranque a partir do ISO live"
+
+msgid "General Critique"
+msgstr "Crítica geral"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Estado do hardware e verificação do sistema."
+
+msgid "Helwan System Diagnostics"
+msgstr "Diagnóstico do sistema Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "Instalar Helwan Linux"
+
+msgid "Install Linux"
+msgstr "Instalar Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "A instalar o kernel Linux"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "A instalar o kernel Linux Zen"
+
+msgid "Launch Manager"
+msgstr "Iniciar o gestor"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Gira a afinidade da CPU, a E/S e a rede."
+
+msgid "No Change Needed"
+msgstr "Não é necessária nenhuma alteração"
+
+msgid "Partition Manager (GParted)"
+msgstr "Gestor de partições (GParted)"
+
+msgid "Performance Issue"
+msgstr "Problema de desempenho"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Rastreador de desempenho (reparador de arranque)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Rastreador de desempenho (reparador de rede)"
+
+msgid "Please select a valid system language."
+msgstr "Selecione um idioma do sistema válido."
+
+msgid "Please write something first."
+msgstr "Escreva algo primeiro."
+
+msgid "Process Manager (GUI)"
+msgstr "Gestor de processos (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Correções rápidas"
+
+msgid "Rebuild Initramfs"
+msgstr "Reconstruir o initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Reconstruir o initramfs do LTS"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Não foram encontradas as ferramentas de sistema necessárias. Certifique-se "
+"de que 'pkexec', 'sed' e 'locale-gen' estão instalados."
+
+msgid "Restart Network"
+msgstr "Reiniciar a rede"
+
+msgid "Run Momo"
+msgstr "Executar o Momo"
+
+msgid "Send Options"
+msgstr "Opções de envio"
+
+msgid "Submit Feedback"
+msgstr "Enviar comentários"
+
+msgid "Suggestions / Comments"
+msgstr "Sugestões / comentários"
+
+msgid "System Doctor (Momo)"
+msgstr "Médico do sistema (Momo)"
+
+msgid "System Services"
+msgstr "Serviços do sistema"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"O idioma do sistema foi alterado com sucesso. Reinicie o sistema para "
+"aplicar as alterações."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Conte-nos a sua opinião sobre o sistema, o desempenho ou quaisquer problemas"
+" que tenha encontrado......"
+
+msgid "Thank you"
+msgstr "Obrigado"
+
+msgid "The selected language is already active."
+msgstr "O idioma selecionado já está ativo."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "Isto irá verificar a integridade de todos os pacotes instalados."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Isto irá reconstruir o initramfs especificamente para o kernel LTS."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Isto irá regenerar a configuração do GRUB."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Isto irá reiniciar o NetworkManager. A sua ligação pode cair brevemente."
+
+msgid "Trace"
+msgstr "Rastreio"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Não foi possível detetar o estado do serviço Bluetooth."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Atualizar o carregador de arranque (GRUB)"
+
+msgid "Update GRUB"
+msgstr "Atualizar o GRUB"
+
+msgid "Warning"
+msgstr "Aviso"
+
+msgid "Your critique has been sent!"
+msgstr "A sua crítica foi enviada!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

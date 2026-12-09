@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Alkalmazás nyelve:"
 msgid "Application Theme:"
 msgstr "Alkalmazás témája:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Az alkalmazás nyelve megváltozott. Néhány változtatáshoz szükség lehet az alkalmazás újraindítására."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Az alkalmazás nyelve megváltozott. Néhány változtatáshoz szükség lehet az "
+"alkalmazás újraindítására."
 
 msgid "Apply System Language"
 msgstr "Rendszer nyelvének alkalmazása"
@@ -26,8 +31,12 @@ msgstr "Elérhető lemezterület:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Régi csomagok törlése (utolsó 2 verzió megtartása)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Pacman gyorsítótárának törlése (teljes) - Figyelem! Ez eltávolítja az összes letöltött csomagot."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Pacman gyorsítótárának törlése (teljes) - Figyelem! Ez eltávolítja az összes"
+" letöltött csomagot."
 
 msgid "Cleanup Done"
 msgstr "Tisztítás kész"
@@ -86,8 +95,12 @@ msgstr "Processzor:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Árva csomagok eltávolítása - Olyan csomagok, amelyekre egyetlen telepített csomagnak sincs szüksége."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Árva csomagok eltávolítása - Olyan csomagok, amelyekre egyetlen telepített "
+"csomagnak sincs szüksége."
 
 msgid "Remove Sync Folders"
 msgstr "Szinkronizálási mappák eltávolítása"
@@ -137,11 +150,19 @@ msgstr "Rendszer nyelve:"
 msgid "System Updates"
 msgstr "Rendszerfrissítések"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "A rendszer nyelve sikeresen alkalmazva. A változások teljes érvényesüléséhez szükség lehet a rendszer újraindítására."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"A rendszer nyelve sikeresen alkalmazva. A változások teljes érvényesüléséhez"
+" szükség lehet a rendszer újraindítására."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Ez a művelet rendszergazdai jogosultságokat igényel a szinkronizálási mappa eltávolításához. Lehet, hogy meg kell adnia a jelszavát."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Ez a művelet rendszergazdai jogosultságokat igényel a szinkronizálási mappa "
+"eltávolításához. Lehet, hogy meg kell adnia a jelszavát."
 
 msgid "Update System (Pacman)"
 msgstr "Rendszer frissítése (Pacman)"
@@ -155,20 +176,238 @@ msgstr "Üdvözöljük"
 msgid "Welcome to Helwan Linux"
 msgstr "Üdvözöljük a Helwan Linuxon"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Üdvözöljük a Helwan Linux világában! ❤️\nAzért vagyunk itt, hogy segítsünk álmai megvalósításában a legerősebb alapokon!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Üdvözöljük a Helwan Linux világában! ❤️\n"
+"Azért vagyunk itt, hogy segítsünk álmai megvalósításában a legerősebb alapokon!"
 
 msgid "Yay is not installed."
 msgstr "A Yay nincs telepítve."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "A következő parancsokat root jogosultságokkal fogja futtatni:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"A következő parancsokat root jogosultságokkal fogja futtatni:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nBiztosan folytatni szeretné?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Biztosan folytatni szeretné?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
-msgstr "A pkexec parancs nem található. Győződjön meg róla, hogy a polkit telepítve van."
+msgstr ""
+"A pkexec parancs nem található. Győződjön meg róla, hogy a polkit telepítve "
+"van."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
 msgstr "Az xfce4-terminal nincs telepítve. Telepítse az xfce4-terminalt."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Váratlan hiba történt:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "A Bluetooth jelenleg ki van kapcsolva. Bekapcsolja?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "A Bluetooth jelenleg be van kapcsolva. Kikapcsolja?"
+
+msgid "Bug Report"
+msgstr "Hibajelentés"
+
+msgid "Check & Fix Packages"
+msgstr "Csomagok ellenőrzése és javítása"
+
+msgid "Check Packages"
+msgstr "Csomagok ellenőrzése"
+
+msgid "Could not verify current system language:\n"
+msgstr "Az aktuális rendszernyelvet nem sikerült ellenőrizni:\n"
+
+msgid "Critique Type:"
+msgstr "Az értékelés típusa:"
+
+msgid "Distribution Critique"
+msgstr "Disztribúció értékelése"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Empty feedback"
+msgstr "Üres visszajelzés"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Bluetooth be- / kikapcsolása"
+
+msgid "Failed to apply system language:\n"
+msgstr "A rendszernyelv alkalmazása sikertelen:\n"
+
+msgid "Feature Request"
+msgstr "Funkciókérés"
+
+msgid "Feedback"
+msgstr "Visszajelzés"
+
+msgid "Fix update and install problems"
+msgstr "Frissítési és telepítési problémák javítása"
+
+msgid "Fix your boot in live ISO"
+msgstr "Javítsa a rendszerindítást a live ISO-ról"
+
+msgid "General Critique"
+msgstr "Általános értékelés"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Hardver állapota és rendszerellenőrzés."
+
+msgid "Helwan System Diagnostics"
+msgstr "Helwan rendszerdiagnosztika"
+
+msgid "Install Helwan Linux"
+msgstr "Helwan Linux telepítése"
+
+msgid "Install Linux"
+msgstr "Linux telepítése"
+
+msgid "Installing Linux Kernel"
+msgstr "Linux kernel telepítése"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Linux Zen kernel telepítése"
+
+msgid "Launch Manager"
+msgstr "Kezelő indítása"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "CPU-affinitás, I/O és hálózat kezelése."
+
+msgid "No Change Needed"
+msgstr "Nincs szükség változtatásra"
+
+msgid "Partition Manager (GParted)"
+msgstr "Partíciókezelő (GParted)"
+
+msgid "Performance Issue"
+msgstr "Teljesítményprobléma"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Teljesítménynyomkövető (rendszerindítás-javító)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Teljesítménynyomkövető (hálózatjavító)"
+
+msgid "Please select a valid system language."
+msgstr "Kérjük, válasszon érvényes rendszernyelvet."
+
+msgid "Please write something first."
+msgstr "Kérjük, először írjon valamit."
+
+msgid "Process Manager (GUI)"
+msgstr "Folyamatkezelő (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Gyorsjavítások"
+
+msgid "Rebuild Initramfs"
+msgstr "Initramfs újraépítése"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "LTS initramfs újraépítése"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"A szükséges rendszereszközök nem találhatók. Győződjön meg róla, hogy a "
+"'pkexec', a 'sed' és a 'locale-gen' telepítve van."
+
+msgid "Restart Network"
+msgstr "Hálózat újraindítása"
+
+msgid "Run Momo"
+msgstr "Momo futtatása"
+
+msgid "Send Options"
+msgstr "Küldési beállítások"
+
+msgid "Submit Feedback"
+msgstr "Visszajelzés küldése"
+
+msgid "Suggestions / Comments"
+msgstr "Javaslatok / megjegyzések"
+
+msgid "System Doctor (Momo)"
+msgstr "Rendszerorvos (Momo)"
+
+msgid "System Services"
+msgstr "Rendszerszolgáltatások"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"A rendszernyelv sikeresen megváltozott. A módosítások érvényesítéséhez "
+"indítsa újra a rendszert."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Mondja el a véleményét a rendszerről, a teljesítményről vagy bármilyen "
+"felmerült problémáról......"
+
+msgid "Thank you"
+msgstr "Köszönjük"
+
+msgid "The selected language is already active."
+msgstr "A kiválasztott nyelv már aktív."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "Ez ellenőrzi az összes telepített csomag integritását."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Ez az initramfs-t kifejezetten az LTS kernelhez építi újra."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Ez újragenerálja a GRUB konfigurációját."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Ez újraindítja a NetworkManagert. A kapcsolat rövid időre megszakadhat."
+
+msgid "Trace"
+msgstr "Nyomkövetés"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "A Bluetooth szolgáltatás állapota nem állapítható meg."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Rendszerbetöltő frissítése (GRUB)"
+
+msgid "Update GRUB"
+msgstr "GRUB frissítése"
+
+msgid "Warning"
+msgstr "Figyelmeztetés"
+
+msgid "Your critique has been sent!"
+msgstr "Az értékelése elküldve!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

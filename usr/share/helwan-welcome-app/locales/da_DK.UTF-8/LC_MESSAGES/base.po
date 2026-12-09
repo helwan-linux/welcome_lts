@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Applikationssprog:"
 msgid "Application Theme:"
 msgstr "Applikationstema:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Applikationssproget er blevet ændret. Nogle ændringer kræver muligvis en genstart af applikationen."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Applikationssproget er blevet ændret. Nogle ændringer kræver muligvis en "
+"genstart af applikationen."
 
 msgid "Apply System Language"
 msgstr "Anvend systemsprog"
@@ -26,8 +31,12 @@ msgstr "Tilgængelig diskplads:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Ryd gamle pakker (Behold de 2 seneste versioner)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Ryd Pacman-cache (fuld) - Advarsel! Dette vil fjerne alle downloadede pakker."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Ryd Pacman-cache (fuld) - Advarsel! Dette vil fjerne alle downloadede "
+"pakker."
 
 msgid "Cleanup Done"
 msgstr "Oprydning færdig"
@@ -86,8 +95,12 @@ msgstr "Processor:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Fjern forældreløse pakker - Pakker der ikke længere er påkrævet af nogen installerede pakker."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Fjern forældreløse pakker - Pakker der ikke længere er påkrævet af nogen "
+"installerede pakker."
 
 msgid "Remove Sync Folders"
 msgstr "Fjern synkroniseringsmapper"
@@ -137,11 +150,19 @@ msgstr "Systemsprog:"
 msgid "System Updates"
 msgstr "Systemopdateringer"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Systemsproget er anvendt. Du skal muligvis genstarte systemet for at ændringerne træder fuldt i kraft."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Systemsproget er anvendt. Du skal muligvis genstarte systemet for at "
+"ændringerne træder fuldt i kraft."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Denne handling kræver administratorrettigheder for at fjerne synkroniseringsmappen. Du vil muligvis blive bedt om dit kodeord."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Denne handling kræver administratorrettigheder for at fjerne "
+"synkroniseringsmappen. Du vil muligvis blive bedt om dit kodeord."
 
 msgid "Update System (Pacman)"
 msgstr "Opdater system (Pacman)"
@@ -155,20 +176,237 @@ msgstr "Velkommen"
 msgid "Welcome to Helwan Linux"
 msgstr "Velkommen til Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Velkommen til Helwan Linux' verden! ❤️\nVi er her for at hjælpe dig med at bygge dine drømme på det stærkeste fundament!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Velkommen til Helwan Linux' verden! ❤️\n"
+"Vi er her for at hjælpe dig med at bygge dine drømme på det stærkeste fundament!"
 
 msgid "Yay is not installed."
 msgstr "Yay er ikke installeret."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Du er ved at køre følgende kommandoer med root-privilegier:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Du er ved at køre følgende kommandoer med root-privilegier:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nEr du sikker på, at du vil fortsætte?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Er du sikker på, at du vil fortsætte?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
-msgstr "Kommandoen pkexec blev ikke fundet. Sørg for at polkit er installeret."
+msgstr ""
+"Kommandoen pkexec blev ikke fundet. Sørg for at polkit er installeret."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
 msgstr "xfce4-terminal er ikke installeret. Installer xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Der opstod en uventet fejl:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Bluetooth er i øjeblikket deaktiveret. Vil du aktivere det?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Bluetooth er i øjeblikket aktiveret. Vil du deaktivere det?"
+
+msgid "Bug Report"
+msgstr "Fejlrapport"
+
+msgid "Check & Fix Packages"
+msgstr "Tjek og ret pakker"
+
+msgid "Check Packages"
+msgstr "Tjek pakker"
+
+msgid "Could not verify current system language:\n"
+msgstr "Kunne ikke bekræfte det aktuelle systemsprog:\n"
+
+msgid "Critique Type:"
+msgstr "Type af kritik:"
+
+msgid "Distribution Critique"
+msgstr "Kritik af distributionen"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Empty feedback"
+msgstr "Tom feedback"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "Aktivér / deaktivér Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "Kunne ikke anvende systemsproget:\n"
+
+msgid "Feature Request"
+msgstr "Funktionsønske"
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "Fix update and install problems"
+msgstr "Ret problemer med opdatering og installation"
+
+msgid "Fix your boot in live ISO"
+msgstr "Reparer din opstart fra live-ISO"
+
+msgid "General Critique"
+msgstr "Generel kritik"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Hardwarestatus og systemtjek."
+
+msgid "Helwan System Diagnostics"
+msgstr "Helwan-systemdiagnostik"
+
+msgid "Install Helwan Linux"
+msgstr "Installer Helwan Linux"
+
+msgid "Install Linux"
+msgstr "Installer Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "Installerer Linux-kerne"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Installerer Linux Zen-kerne"
+
+msgid "Launch Manager"
+msgstr "Start administrator"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Administrer CPU-affinitet, I/O og netværk."
+
+msgid "No Change Needed"
+msgstr "Ingen ændring nødvendig"
+
+msgid "Partition Manager (GParted)"
+msgstr "Partitionsstyring (GParted)"
+
+msgid "Performance Issue"
+msgstr "Ydelsesproblem"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Ydelsessporing (opstartsreparation)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Ydelsessporing (netværksreparation)"
+
+msgid "Please select a valid system language."
+msgstr "Vælg et gyldigt systemsprog."
+
+msgid "Please write something first."
+msgstr "Skriv venligst noget først."
+
+msgid "Process Manager (GUI)"
+msgstr "Procesadministration (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Hurtige rettelser"
+
+msgid "Rebuild Initramfs"
+msgstr "Genopbyg initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Genopbyg LTS-initramfs"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"De nødvendige systemværktøjer blev ikke fundet. Kontrollér, at 'pkexec', "
+"'sed' og 'locale-gen' er installeret."
+
+msgid "Restart Network"
+msgstr "Genstart netværk"
+
+msgid "Run Momo"
+msgstr "Kør Momo"
+
+msgid "Send Options"
+msgstr "Indstillinger for afsendelse"
+
+msgid "Submit Feedback"
+msgstr "Send feedback"
+
+msgid "Suggestions / Comments"
+msgstr "Forslag / kommentarer"
+
+msgid "System Doctor (Momo)"
+msgstr "Systemlæge (Momo)"
+
+msgid "System Services"
+msgstr "Systemtjenester"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"Systemsproget blev ændret. Genstart systemet for at anvende ændringerne."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Fortæl os din mening om systemet, ydelsen eller eventuelle problemer, du er "
+"stødt på......"
+
+msgid "Thank you"
+msgstr "Tak"
+
+msgid "The selected language is already active."
+msgstr "Det valgte sprog er allerede aktivt."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr "Dette tjekker alle installerede pakker for integritetsproblemer."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Dette genopbygger initramfs specifikt til LTS-kernen."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Dette genskaber GRUB-konfigurationen."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Dette genstarter NetworkManager. Din forbindelse kan kortvarigt blive "
+"afbrudt."
+
+msgid "Trace"
+msgstr "Spor"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Kunne ikke registrere status for Bluetooth-tjenesten."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "Opdater bootloader (GRUB)"
+
+msgid "Update GRUB"
+msgstr "Opdater GRUB"
+
+msgid "Warning"
+msgstr "Advarsel"
+
+msgid "Your critique has been sent!"
+msgstr "Din kritik er blevet sendt!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

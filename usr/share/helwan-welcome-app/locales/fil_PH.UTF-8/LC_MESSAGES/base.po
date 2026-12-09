@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "Wika ng Aplikasyon:"
 msgid "Application Theme:"
 msgstr "Tema ng Aplikasyon:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "Nagbago ang wika ng aplikasyon. Maaaring kailanganin ang pag-restart ng aplikasyon para sa ilang pagbabago."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"Nagbago ang wika ng aplikasyon. Maaaring kailanganin ang pag-restart ng "
+"aplikasyon para sa ilang pagbabago."
 
 msgid "Apply System Language"
 msgstr "I-apply ang Wika ng Sistema"
@@ -26,8 +31,12 @@ msgstr "Available na Disk Space:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "Linisin ang Lumang Packages (Panatilihin ang Huling 2 Bersyon)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "Linisin ang Pacman Cache (Buong Cache) - Babala! Tatanggalin nito ang lahat ng na-download na packages."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"Linisin ang Pacman Cache (Buong Cache) - Babala! Tatanggalin nito ang lahat "
+"ng na-download na packages."
 
 msgid "Cleanup Done"
 msgstr "Tapos na ang Paglilinis"
@@ -72,13 +81,13 @@ msgid "Open YouTube Channel"
 msgstr "Buksan ang YouTube Channel"
 
 msgid "Pacman Cleaner"
-msgstr "Pacman Cleaner"
+msgstr "Panlinis ng Pacman"
 
 msgid "Pacman cleanup tasks completed."
 msgstr "Natapos ang mga gawain sa paglilinis ng Pacman."
 
 msgid "Performance Monitor"
-msgstr "Performance Monitor"
+msgstr "Monitor ng Performance"
 
 msgid "Processor:"
 msgstr "Processor:"
@@ -86,8 +95,12 @@ msgstr "Processor:"
 msgid "RAM:"
 msgstr "RAM:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "Tanggalin ang Orphan Packages - Mga package na hindi na kailangan ng anumang naka-install na package."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"Tanggalin ang Orphan Packages - Mga package na hindi na kailangan ng anumang"
+" naka-install na package."
 
 msgid "Remove Sync Folders"
 msgstr "Tanggalin ang Sync Folders"
@@ -123,7 +136,7 @@ msgid "Sync folder removal initiated."
 msgstr "Sinimulan ang pagtanggal ng sync folder."
 
 msgid "System Cleaner"
-msgstr "System Cleaner"
+msgstr "Panlinis ng Sistema"
 
 msgid "System Information"
 msgstr "Impormasyon ng Sistema"
@@ -137,11 +150,19 @@ msgstr "Wika ng Sistema:"
 msgid "System Updates"
 msgstr "Mga Update ng Sistema"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "Matagumpay na na-apply ang wika ng sistema. Maaaring kailanganin mong i-restart ang iyong sistema para tuluyang magkabisa ang mga pagbabago."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"Matagumpay na na-apply ang wika ng sistema. Maaaring kailanganin mong "
+"i-restart ang iyong sistema para tuluyang magkabisa ang mga pagbabago."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "Kinakailangan ang administrator privileges para tanggalin ang sync folder. Maaaring hingin ang iyong password."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"Kinakailangan ang administrator privileges para tanggalin ang sync folder. "
+"Maaaring hingin ang iyong password."
 
 msgid "Update System (Pacman)"
 msgstr "I-update ang Sistema (Pacman)"
@@ -155,20 +176,241 @@ msgstr "Maligayang Pagdating"
 msgid "Welcome to Helwan Linux"
 msgstr "Maligayang Pagdating sa Helwan Linux"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "Maligayang pagdating sa mundo ng Helwan Linux! ❤️\nNarito kami upang tulungan kang buuin ang iyong mga pangarap sa pinakamalakas na pundasyon!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"Maligayang pagdating sa mundo ng Helwan Linux! ❤️\n"
+"Narito kami upang tulungan kang buuin ang iyong mga pangarap sa pinakamalakas na pundasyon!"
 
 msgid "Yay is not installed."
 msgstr "Hindi naka-install ang Yay."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "Ikaw ay magpapatakbo ng mga sumusunod na command gamit ang root privileges:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"Ikaw ay magpapatakbo ng mga sumusunod na command gamit ang root privileges:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nSigurado ka bang gusto mong magpatuloy?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"Sigurado ka bang gusto mong magpatuloy?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
-msgstr "Hindi nakita ang pkexec command. Siguraduhing naka-install ang polkit."
+msgstr ""
+"Hindi nakita ang pkexec command. Siguraduhing naka-install ang polkit."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
-msgstr "Hindi naka-install ang xfce4-terminal. Paki-install ang xfce4-terminal."
+msgstr ""
+"Hindi naka-install ang xfce4-terminal. Paki-install ang xfce4-terminal."
+
+msgid "An unexpected error occurred:\n"
+msgstr "Nagkaroon ng hindi inaasahang error:\n"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "Naka-disable ang Bluetooth sa ngayon. I-enable ito?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "Naka-enable ang Bluetooth sa ngayon. I-disable ito?"
+
+msgid "Bug Report"
+msgstr "Ulat ng Bug"
+
+msgid "Check & Fix Packages"
+msgstr "Suriin at Ayusin ang mga Package"
+
+msgid "Check Packages"
+msgstr "Suriin ang mga Package"
+
+msgid "Could not verify current system language:\n"
+msgstr "Hindi ma-verify ang kasalukuyang wika ng sistema:\n"
+
+msgid "Critique Type:"
+msgstr "Uri ng Puna:"
+
+msgid "Distribution Critique"
+msgstr "Puna sa Distribution"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Empty feedback"
+msgstr "Walang laman na feedback"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "I-enable / I-disable ang Bluetooth"
+
+msgid "Failed to apply system language:\n"
+msgstr "Nabigong ilapat ang wika ng sistema:\n"
+
+msgid "Feature Request"
+msgstr "Kahilingan para sa Feature"
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "Fix update and install problems"
+msgstr "Ayusin ang mga problema sa pag-update at pag-install"
+
+msgid "Fix your boot in live ISO"
+msgstr "Ayusin ang iyong boot mula sa live ISO"
+
+msgid "General Critique"
+msgstr "Pangkalahatang Puna"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "Kalusugan ng hardware at pagsusuri ng sistema."
+
+msgid "Helwan System Diagnostics"
+msgstr "Diagnostics ng Sistema ng Helwan"
+
+msgid "Install Helwan Linux"
+msgstr "I-install ang Helwan Linux"
+
+msgid "Install Linux"
+msgstr "I-install ang Linux"
+
+msgid "Installing Linux Kernel"
+msgstr "Ini-install ang Linux Kernel"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Ini-install ang Linux Zen Kernel"
+
+msgid "Launch Manager"
+msgstr "Buksan ang Tagapamahala"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "Pamahalaan ang CPU affinity, I/O, at network."
+
+msgid "No Change Needed"
+msgstr "Hindi Kailangan ng Pagbabago"
+
+msgid "Partition Manager (GParted)"
+msgstr "Tagapamahala ng Partition (GParted)"
+
+msgid "Performance Issue"
+msgstr "Isyu sa Performance"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "Performance Tracer (Tagapag-ayos ng Boot)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "Performance Tracer (Tagapag-ayos ng Network)"
+
+msgid "Please select a valid system language."
+msgstr "Pumili ng wastong wika ng sistema."
+
+msgid "Please write something first."
+msgstr "Magsulat muna ng kahit ano."
+
+msgid "Process Manager (GUI)"
+msgstr "Tagapamahala ng Proseso (GUI)"
+
+msgid "Quick Fixes"
+msgstr "Mabilis na Ayos"
+
+msgid "Rebuild Initramfs"
+msgstr "Muling Buuin ang Initramfs"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "Muling Buuin ang LTS Initramfs"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"Hindi nahanap ang mga kinakailangang tool ng sistema. Tiyaking naka-install "
+"ang 'pkexec', 'sed', at 'locale-gen'."
+
+msgid "Restart Network"
+msgstr "I-restart ang Network"
+
+msgid "Run Momo"
+msgstr "Patakbuhin ang Momo"
+
+msgid "Send Options"
+msgstr "Mga Opsyon sa Pagpapadala"
+
+msgid "Submit Feedback"
+msgstr "Ipadala ang Feedback"
+
+msgid "Suggestions / Comments"
+msgstr "Mga Mungkahi / Komento"
+
+msgid "System Doctor (Momo)"
+msgstr "Doktor ng Sistema (Momo)"
+
+msgid "System Services"
+msgstr "Mga Serbisyo ng Sistema"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"Matagumpay na napalitan ang wika ng sistema. I-restart ang iyong sistema "
+"para mailapat ang mga pagbabago."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"Sabihin sa amin ang iyong opinyon tungkol sa sistema, performance, o anumang"
+" isyung naranasan mo......"
+
+msgid "Thank you"
+msgstr "Salamat"
+
+msgid "The selected language is already active."
+msgstr "Aktibo na ang napiling wika."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr ""
+"Susuriin nito ang lahat ng naka-install na package para sa mga isyu sa "
+"integridad."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "Muling bubuuin nito ang initramfs partikular para sa LTS kernel."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "Muling gagawin nito ang configuration ng GRUB."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"Ire-restart nito ang NetworkManager. Maaaring saglit na maputol ang iyong "
+"koneksyon."
+
+msgid "Trace"
+msgstr "Pagsubaybay"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "Hindi matukoy ang status ng serbisyo ng Bluetooth."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "I-update ang Bootloader (GRUB)"
+
+msgid "Update GRUB"
+msgstr "I-update ang GRUB"
+
+msgid "Warning"
+msgstr "Babala"
+
+msgid "Your critique has been sent!"
+msgstr "Naipadala na ang iyong puna!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"

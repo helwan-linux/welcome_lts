@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Helwan Linux\n"
@@ -14,8 +15,12 @@ msgstr "பயன்பாட்டு மொழி:"
 msgid "Application Theme:"
 msgstr "பயன்பாட்டு தீம்:"
 
-msgid "Application language has been changed. Some changes may require an application restart."
-msgstr "பயன்பாட்டு மொழி மாற்றப்பட்டுள்ளது. சில மாற்றங்களுக்கு செயலியை மீண்டும் தொடங்க வேண்டியிருக்கலாம்."
+msgid ""
+"Application language has been changed. Some changes may require an "
+"application restart."
+msgstr ""
+"பயன்பாட்டு மொழி மாற்றப்பட்டுள்ளது. சில மாற்றங்களுக்கு செயலியை மீண்டும் "
+"தொடங்க வேண்டியிருக்கலாம்."
 
 msgid "Apply System Language"
 msgstr "கணினி மொழியை பொருத்து"
@@ -26,8 +31,12 @@ msgstr "கிடைக்கும் டிஸ்க் இடம்:"
 msgid "Clean Old Packages (Keep Last 2 Versions)"
 msgstr "பழைய பேக்கேஜ்களை சுத்தம் செய் (கடைசி 2 பதிப்புகளை வைத்திரு)"
 
-msgid "Clean Pacman Cache (Full) - Warning! This will remove all downloaded packages."
-msgstr "பேக்மேன் காசே சுத்தம் செய் (முழுமையாக) - எச்சரிக்கை! இது அனைத்து பதிவிறக்கம் செய்யப்பட்ட பேக்கேஜ்களையும் நீக்கும்."
+msgid ""
+"Clean Pacman Cache (Full) - Warning! This will remove all downloaded "
+"packages."
+msgstr ""
+"பேக்மேன் காசே சுத்தம் செய் (முழுமையாக) - எச்சரிக்கை! இது அனைத்து பதிவிறக்கம்"
+" செய்யப்பட்ட பேக்கேஜ்களையும் நீக்கும்."
 
 msgid "Cleanup Done"
 msgstr "சுத்தம் முடிந்தது"
@@ -86,8 +95,12 @@ msgstr "ப்ராசஸர்:"
 msgid "RAM:"
 msgstr "ரேம்:"
 
-msgid "Remove Orphan Packages - Packages that are no longer required by any installed package."
-msgstr "இயல்பு இழந்த பேக்கேஜ்களை நீக்கு - இனி எந்த நிறுவப்பட்ட பேக்கேஜ்களாலும் தேவையில்லை."
+msgid ""
+"Remove Orphan Packages - Packages that are no longer required by any "
+"installed package."
+msgstr ""
+"இயல்பு இழந்த பேக்கேஜ்களை நீக்கு - இனி எந்த நிறுவப்பட்ட பேக்கேஜ்களாலும் "
+"தேவையில்லை."
 
 msgid "Remove Sync Folders"
 msgstr "சிங்க் கோப்புறைகளை நீக்கு"
@@ -137,11 +150,18 @@ msgstr "கணினி மொழி:"
 msgid "System Updates"
 msgstr "கணினி புதுப்பிப்புகள்"
 
-msgid "System language applied successfully. You might need to restart your system for the changes to take full effect."
-msgstr "கணினி மொழி வெற்றிகரமாக பொருத்தப்பட்டது. மாற்றங்களை முழுமையாக செயல்படுத்த கணினியை மறுதொடக்கம் செய்ய வேண்டியிருக்கும்."
+msgid ""
+"System language applied successfully. You might need to restart your system "
+"for the changes to take full effect."
+msgstr ""
+"கணினி மொழி வெற்றிகரமாக பொருத்தப்பட்டது. மாற்றங்களை முழுமையாக செயல்படுத்த "
+"கணினியை மறுதொடக்கம் செய்ய வேண்டியிருக்கும்."
 
-msgid "This action requires administrator privileges to remove the sync folder. You might be asked for your password."
-msgstr "சிங்க் கோப்புறை நீக்க நிர்வாகி அனுமதி தேவை. உங்கள் கடவுச்சொல் கேட்கப்படலாம்."
+msgid ""
+"This action requires administrator privileges to remove the sync folder. You"
+" might be asked for your password."
+msgstr ""
+"சிங்க் கோப்புறை நீக்க நிர்வாகி அனுமதி தேவை. உங்கள் கடவுச்சொல் கேட்கப்படலாம்."
 
 msgid "Update System (Pacman)"
 msgstr "கணினியை புதுப்பிக்கவும் (பேக்மேன்)"
@@ -155,20 +175,242 @@ msgstr "வரவேற்பு"
 msgid "Welcome to Helwan Linux"
 msgstr "ஹெல்வான் லினக்ஸ்-க்கு வரவேற்பு"
 
-msgid "Welcome to the world of Helwan Linux! ❤️\nWe are here to help you build your dreams on the strongest foundation!"
-msgstr "ஹெல்வான் லினக்ஸ் உலகிற்கு வரவேற்பு! ❤️\nஉங்கள் கனவுகளை மிக வலுவான அடித்தளத்தில் கட்ட உதவ இங்கே இருக்கிறோம்!"
+msgid ""
+"Welcome to the world of Helwan Linux! ❤️\n"
+"We are here to help you build your dreams on the strongest foundation!"
+msgstr ""
+"ஹெல்வான் லினக்ஸ் உலகிற்கு வரவேற்பு! ❤️\n"
+"உங்கள் கனவுகளை மிக வலுவான அடித்தளத்தில் கட்ட உதவ இங்கே இருக்கிறோம்!"
 
 msgid "Yay is not installed."
 msgstr "யாய் நிறுவப்படவில்லை."
 
-msgid "You are about to run the following commands with root privileges:\n\n"
-msgstr "நீங்கள் கீழ்காணும் கட்டளைகளை ரூட் உரிமைகளுடன் இயக்க உள்ளீர்கள்:\n\n"
+msgid ""
+"You are about to run the following commands with root privileges:\n"
+"\n"
+msgstr ""
+"நீங்கள் கீழ்காணும் கட்டளைகளை ரூட் உரிமைகளுடன் இயக்க உள்ளீர்கள்:\n"
+"\n"
 
-msgid "\n\nAre you sure you want to continue?"
-msgstr "\n\nதொடர விரும்புகிறீர்களா?"
+msgid ""
+"\n"
+"\n"
+"Are you sure you want to continue?"
+msgstr ""
+"\n"
+"\n"
+"தொடர விரும்புகிறீர்களா?"
 
 msgid "pkexec command not found. Ensure polkit is installed."
-msgstr "pkexec கட்டளை கிடைக்கவில்லை. polkit நிறுவப்பட்டுள்ளதா என்பதை உறுதிப்படுத்தவும்."
+msgstr ""
+"pkexec கட்டளை கிடைக்கவில்லை. polkit நிறுவப்பட்டுள்ளதா என்பதை "
+"உறுதிப்படுத்தவும்."
 
 msgid "xfce4-terminal is not installed. Please install xfce4-terminal."
-msgstr "xfce4-terminal நிறுவப்படவில்லை. தயவுசெய்து xfce4-terminal ஐ நிறுவவும்."
+msgstr ""
+"xfce4-terminal நிறுவப்படவில்லை. தயவுசெய்து xfce4-terminal ஐ நிறுவவும்."
+
+msgid "An unexpected error occurred:\n"
+msgstr "எதிர்பாராத பிழை ஏற்பட்டது:\n"
+
+msgid "Bluetooth"
+msgstr "புளூடூத்"
+
+msgid "Bluetooth is currently disabled. Enable it?"
+msgstr "புளூடூத் தற்போது முடக்கத்தில் உள்ளது. அதை இயக்க வேண்டுமா?"
+
+msgid "Bluetooth is currently enabled. Disable it?"
+msgstr "புளூடூத் தற்போது இயக்கத்தில் உள்ளது. அதை முடக்க வேண்டுமா?"
+
+msgid "Bug Report"
+msgstr "பிழை அறிக்கை"
+
+msgid "Check & Fix Packages"
+msgstr "தொகுப்புகளைச் சரிபார்த்து சரிசெய்"
+
+msgid "Check Packages"
+msgstr "தொகுப்புகளைச் சரிபார்"
+
+msgid "Could not verify current system language:\n"
+msgstr "தற்போதைய கணினி மொழியைச் சரிபார்க்க முடியவில்லை:\n"
+
+msgid "Critique Type:"
+msgstr "விமர்சன வகை:"
+
+msgid "Distribution Critique"
+msgstr "விநியோக விமர்சனம்"
+
+msgid "Email"
+msgstr "மின்னஞ்சல்"
+
+msgid "Empty feedback"
+msgstr "வெற்று கருத்து"
+
+msgid "Enable / Disable Bluetooth"
+msgstr "புளூடூத்தை இயக்கு / முடக்கு"
+
+msgid "Failed to apply system language:\n"
+msgstr "கணினி மொழியைப் பயன்படுத்த முடியவில்லை:\n"
+
+msgid "Feature Request"
+msgstr "அம்சக் கோரிக்கை"
+
+msgid "Feedback"
+msgstr "கருத்துகள்"
+
+msgid "Fix update and install problems"
+msgstr "புதுப்பிப்பு மற்றும் நிறுவல் சிக்கல்களைச் சரிசெய்யவும்"
+
+msgid "Fix your boot in live ISO"
+msgstr "Live ISO-இலிருந்து உங்கள் துவக்கத்தைச் சரிசெய்யவும்"
+
+msgid "General Critique"
+msgstr "பொது விமர்சனம்"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Hardware health and system checkup."
+msgstr "வன்பொருள் நலம் மற்றும் கணினிச் சோதனை."
+
+msgid "Helwan System Diagnostics"
+msgstr "Helwan கணினி கண்டறிதல்"
+
+msgid "Install Helwan Linux"
+msgstr "Helwan Linux-ஐ நிறுவவும்"
+
+msgid "Install Linux"
+msgstr "Linux-ஐ நிறுவவும்"
+
+msgid "Installing Linux Kernel"
+msgstr "Linux கர்னல் நிறுவப்படுகிறது"
+
+msgid "Installing Linux Zen Kernel"
+msgstr "Linux Zen கர்னல் நிறுவப்படுகிறது"
+
+msgid "Launch Manager"
+msgstr "மேலாளரைத் தொடங்கு"
+
+msgid "Manage CPU affinity, I/O, and network."
+msgstr "CPU இணைப்பு, I/O மற்றும் பிணையத்தை நிர்வகிக்கவும்."
+
+msgid "No Change Needed"
+msgstr "மாற்றம் தேவையில்லை"
+
+msgid "Partition Manager (GParted)"
+msgstr "பகிர்வு மேலாளர் (GParted)"
+
+msgid "Performance Issue"
+msgstr "செயல்திறன் சிக்கல்"
+
+msgid "Performance Tracer (Boot Fixer)"
+msgstr "செயல்திறன் தடமறிவி (துவக்கச் சரிசெய்தி)"
+
+msgid "Performance Tracer (Net Fixer)"
+msgstr "செயல்திறன் தடமறிவி (பிணையச் சரிசெய்தி)"
+
+msgid "Please select a valid system language."
+msgstr "சரியான கணினி மொழியைத் தேர்ந்தெடுக்கவும்."
+
+msgid "Please write something first."
+msgstr "முதலில் ஏதாவது எழுதவும்."
+
+msgid "Process Manager (GUI)"
+msgstr "செயல்முறை மேலாளர் (GUI)"
+
+msgid "Quick Fixes"
+msgstr "விரைவு திருத்தங்கள்"
+
+msgid "Rebuild Initramfs"
+msgstr "Initramfs-ஐ மீண்டும் உருவாக்கு"
+
+msgid "Rebuild LTS Initramfs"
+msgstr "LTS Initramfs-ஐ மீண்டும் உருவாக்கு"
+
+msgid ""
+"Required system tools not found. Please ensure 'pkexec', 'sed', and 'locale-"
+"gen' are installed."
+msgstr ""
+"தேவையான கணினி கருவிகள் கிடைக்கவில்லை. 'pkexec', 'sed', 'locale-gen' ஆகியவை "
+"நிறுவப்பட்டுள்ளனவா என்று உறுதிசெய்யவும்."
+
+msgid "Restart Network"
+msgstr "பிணையத்தை மீண்டும் தொடங்கு"
+
+msgid "Run Momo"
+msgstr "Momo-வை இயக்கு"
+
+msgid "Send Options"
+msgstr "அனுப்பும் விருப்பங்கள்"
+
+msgid "Submit Feedback"
+msgstr "கருத்தை அனுப்பு"
+
+msgid "Suggestions / Comments"
+msgstr "பரிந்துரைகள் / கருத்துகள்"
+
+msgid "System Doctor (Momo)"
+msgstr "கணினி மருத்துவர் (Momo)"
+
+msgid "System Services"
+msgstr "கணினி சேவைகள்"
+
+msgid ""
+"System language changed successfully. Please restart your system to apply "
+"changes."
+msgstr ""
+"கணினி மொழி வெற்றிகரமாக மாற்றப்பட்டது. மாற்றங்களைப் பயன்படுத்த கணினியை "
+"மீண்டும் தொடங்கவும்."
+
+msgid ""
+"Tell us your opinion about the system, performance, or any issues you "
+"faced......"
+msgstr ""
+"கணினி, செயல்திறன் அல்லது நீங்கள் எதிர்கொண்ட சிக்கல்கள் குறித்த உங்கள் "
+"கருத்தை எங்களுக்குத் தெரிவிக்கவும்......"
+
+msgid "Thank you"
+msgstr "நன்றி"
+
+msgid "The selected language is already active."
+msgstr "தேர்ந்தெடுத்த மொழி ஏற்கனவே செயலில் உள்ளது."
+
+msgid "This will check all installed packages for integrity issues."
+msgstr ""
+"இது நிறுவப்பட்ட அனைத்து தொகுப்புகளிலும் ஒருமைப்பாட்டுச் சிக்கல்கள் உள்ளதா "
+"என்று சரிபார்க்கும்."
+
+msgid "This will rebuild initramfs specifically for the LTS kernel."
+msgstr "இது LTS கர்னலுக்காக மட்டும் initramfs-ஐ மீண்டும் உருவாக்கும்."
+
+msgid "This will regenerate GRUB configuration."
+msgstr "இது GRUB உள்ளமைவை மீண்டும் உருவாக்கும்."
+
+msgid "This will restart NetworkManager. Your connection may drop briefly."
+msgstr ""
+"இது NetworkManager-ஐ மீண்டும் தொடங்கும். உங்கள் இணைப்பு சிறிது நேரம் "
+"துண்டிக்கப்படலாம்."
+
+msgid "Trace"
+msgstr "தடமறிதல்"
+
+msgid "Unable to detect Bluetooth service status."
+msgstr "புளூடூத் சேவையின் நிலையைக் கண்டறிய முடியவில்லை."
+
+msgid "Update Bootloader (GRUB)"
+msgstr "பூட்லோடரை புதுப்பி (GRUB)"
+
+msgid "Update GRUB"
+msgstr "GRUB-ஐ புதுப்பி"
+
+msgid "Warning"
+msgstr "எச்சரிக்கை"
+
+msgid "Your critique has been sent!"
+msgstr "உங்கள் விமர்சனம் அனுப்பப்பட்டது!"
+
+msgid "hel-bootfix"
+msgstr "hel-bootfix"
+
+msgid "hel-netfix"
+msgstr "hel-netfix"
