@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Helwan Welcome First Run
+Comment=Show Helwan Welcome once for this user
+Exec=/usr/bin/helwan-welcome-first-run
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

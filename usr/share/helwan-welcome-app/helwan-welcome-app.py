@@ -20,15 +20,7 @@ from services_tab import create_services_tab
 from feedback_tab import create_feedback_tab
 from helwan_tools import helwan_tools
 
-from system_utils import is_live_system, run_on_live_only
-
-
-@run_on_live_only
-def start_welcome_app():
-    app = WelcomeApp()
-    app.show()
-
-# (تم حذف الاستدعاء المبكر لـ start_welcome_app() لأنه كان بيسبب NameError على الـ Live ISO)
+from system_utils import is_live_system
 
 
 # === إعداد الترجمة ===
